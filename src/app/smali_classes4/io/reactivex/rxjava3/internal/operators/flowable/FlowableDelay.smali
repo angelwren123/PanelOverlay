@@ -1,0 +1,136 @@
+.class public final Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay;
+.super Lio/reactivex/rxjava3/internal/operators/flowable/AbstractFlowableWithUpstream;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay$DelaySubscriber;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lio/reactivex/rxjava3/internal/operators/flowable/AbstractFlowableWithUpstream<",
+        "TT;TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final delay:J
+
+.field final delayError:Z
+
+.field final scheduler:Lio/reactivex/rxjava3/core/Scheduler;
+
+.field final unit:Ljava/util/concurrent/TimeUnit;
+
+
+# direct methods
+.method public constructor <init>(Lio/reactivex/rxjava3/core/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/rxjava3/core/Scheduler;Z)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lio/reactivex/rxjava3/core/Flowable<",
+            "TT;>;J",
+            "Ljava/util/concurrent/TimeUnit;",
+            "Lio/reactivex/rxjava3/core/Scheduler;",
+            "Z)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0, p1}, Lio/reactivex/rxjava3/internal/operators/flowable/AbstractFlowableWithUpstream;-><init>(Lio/reactivex/rxjava3/core/Flowable;)V
+
+    .line 4
+    iput-wide p2, p0, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay;->delay:J
+
+    .line 6
+    iput-object p4, p0, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay;->unit:Ljava/util/concurrent/TimeUnit;
+
+    .line 8
+    iput-object p5, p0, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay;->scheduler:Lio/reactivex/rxjava3/core/Scheduler;
+
+    .line 10
+    iput-boolean p6, p0, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay;->delayError:Z
+
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public subscribeActual(Lpl/oo;)V
+    .locals 8
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lpl/oo;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    iget-boolean v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay;->delayError:Z
+
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 5
+    move-object v2, p1
+
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :cond_0
+    new-instance v0, Lio/reactivex/rxjava3/subscribers/SerializedSubscriber;
+
+    .line 9
+    invoke-direct {v0, p1}, Lio/reactivex/rxjava3/subscribers/SerializedSubscriber;-><init>(Lpl/oo;)V
+
+    .line 12
+    move-object v2, v0
+
+    .line 13
+    :goto_0
+    iget-object p1, p0, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay;->scheduler:Lio/reactivex/rxjava3/core/Scheduler;
+
+    .line 15
+    invoke-virtual {p1}, Lio/reactivex/rxjava3/core/Scheduler;->createWorker()Lio/reactivex/rxjava3/core/Scheduler$Worker;
+
+    .line 18
+    move-result-object v6
+
+    .line 19
+    iget-object p1, p0, Lio/reactivex/rxjava3/internal/operators/flowable/AbstractFlowableWithUpstream;->source:Lio/reactivex/rxjava3/core/Flowable;
+
+    .line 21
+    new-instance v1, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay$DelaySubscriber;
+
+    .line 23
+    iget-wide v3, p0, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay;->delay:J
+
+    .line 25
+    iget-object v5, p0, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay;->unit:Ljava/util/concurrent/TimeUnit;
+
+    .line 27
+    iget-boolean v7, p0, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay;->delayError:Z
+
+    .line 29
+    invoke-direct/range {v1 .. v7}, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableDelay$DelaySubscriber;-><init>(Lpl/oo;JLjava/util/concurrent/TimeUnit;Lio/reactivex/rxjava3/core/Scheduler$Worker;Z)V
+
+    .line 32
+    invoke-virtual {p1, v1}, Lio/reactivex/rxjava3/core/Flowable;->subscribe(Lio/reactivex/rxjava3/core/FlowableSubscriber;)V
+
+    .line 35
+    return-void
+
+    nop
+.end method

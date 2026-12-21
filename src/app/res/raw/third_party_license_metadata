@@ -1,0 +1,402 @@
+0:46 Camera Feature Combination Query
+0:46 Compose Graphics
+0:46 Compose Geometry
+0:46 Annotation
+0:46 Material Components for Android
+0:46 androidx.databinding:databinding-runtime
+48:42 play-services-mlkit-barcode-scanning
+92:16008 Android SDK Platforms
+16102:10695 AndroidX activity library
+26799:10691 AndroidX annotation experimental library
+16102:10695 AndroidX annotation library
+37492:10694 AndroidX architecture core common library
+37492:10694 AndroidX architecture core runtime library
+48188:10694 AndroidX asynclayoutinflater library
+16102:10695 AndroidX collection library
+16102:10695 AndroidX concurrent futures library
+16102:10695 AndroidX coordinatorlayout library
+16102:10695 AndroidX core ktx library
+16102:10695 AndroidX core library
+16102:10695 AndroidX cursoradapter library
+16102:10695 AndroidX customview library
+16102:10695 AndroidX documentfile library
+16102:10695 AndroidX drawerlayout library
+16102:10695 AndroidX exifinterface library
+16102:10695 AndroidX fragment library
+58884:10693 AndroidX interpolator library
+16102:10695 AndroidX legacy coreui library
+16102:10695 AndroidX legacy coreutils library
+16102:10695 AndroidX legacy v4 library
+37492:10694 AndroidX lifecycle common library
+37492:10694 AndroidX lifecycle livedatacore library
+37492:10694 AndroidX lifecycle runtime library
+37492:10694 AndroidX lifecycle viewmodel library
+58884:10693 AndroidX lifecycle viewmodel savedstate library
+16102:10695 AndroidX loader library
+58884:10693 AndroidX localbroadcastmanager library
+16102:10695 AndroidX media base library
+16102:10695 AndroidX print library
+69579:10689 AndroidX savedstate library
+16102:10695 AndroidX swiperefreshlayout library
+37492:10694 AndroidX tracing library
+80270:10695 AndroidX versionedparcelable library
+16102:10695 AndroidX viewpager library
+90967:1096 Animal Sniffer
+92065:1892 Checker Framework Annotations
+93959:11358 Dagger
+105319:11357 Error Prone
+116678:11357 Firebase
+93959:11358 Google Auto
+93959:11358 Guava JDK5
+128037:11362 Guava JDK7
+139401:81008 J2ObjC
+93959:11358 JSR 250
+220411:1602 JSR 305
+222015:11365 JSR 330
+93959:11358 JSpecify
+233382:11357 Jakarta Inject
+244741:11307 JsInterop Annotations
+256050:112095 Kotlin
+105319:11357 Kotlin coroutines
+93959:11358 SafeParcelable library
+368147:11419 TensorFlow Lite Support
+379568:10695 apksig
+93959:11358 gsfclient
+390265:9116 java_annotations
+399383:11356 kotlinx_atomicfu
+410741:47 kotlinx-coroutines-play-services
+0:46 Compose Material Components
+0:46 Camera Video
+0:46 Android Support ExifInterface
+0:46 Browser
+48:42 barcode-scanning
+0:46 com.google.firebase:firebase-bom
+0:46 DataStore
+0:46 AndroidX Autofill
+0:46 Compose Saveable
+410741:47 Converter: kotlinx.serialization
+0:46 com.google.firebase:firebase-crashlytics
+410790:11361 Tape
+422153:47 play-services-ads
+93959:11358 Conscrypt
+422202:12539 ExoPlayer
+434743:13092 Gson
+447837:11359 HighwayHash
+459198:1732 Protocol Buffers
+460932:1732 Protocol Buffers for Java
+93959:11358 Tink
+93959:11358 Volley
+93959:11358 android_build
+462666:1036 checker_framework_util
+463704:10141 customtabsclient
+460932:1732 kotlin
+473847:11356 kotlinx_serialization
+485205:12834 mp4parser
+498041:8987 p2putils
+507030:81 Pangle mediation adapter for the Google Mobile Ads SDK
+0:46 AppCompat Resources
+0:46 Compose UI Text
+0:46 Compose Navigation
+0:46 SQLite Framework Integration
+0:46 DataStore Core
+0:46 SQLite
+0:46 Compose Google Fonts integration
+0:46 javax.inject
+422153:47 play-services-measurement
+422153:47 play-services-tasks
+0:46 Android Support AnimatedVectorDrawable
+0:46 Android Arch-Runtime
+0:46 Android App Startup Runtime
+0:46 Emoji2
+0:46 Accompanist Permissions
+410741:47 coil
+0:46 Android ConstraintLayout
+0:46 Compose UI Text
+0:46 Media3 UI module
+422153:47 user-messaging-platform
+0:46 com.google.android.datatransport:transport-backend-cct
+0:46 Lifecycle Runtime
+0:46 Fragment Kotlin Extensions
+0:46 Compose Tooling Data
+0:46 Compose Material3 Components
+0:46 Kotlin Stdlib Common
+0:46 Compose Runtime Annotation
+507113:47 Chinese to Pinyin
+0:46 DataStore Core Okio
+0:46 androidx.core:core-viewtree
+0:46 Camera2
+0:46 Lifecycle ViewModel
+0:46 AndroidX Futures
+0:46 Experimental annotation
+0:46 Android ConstraintLayout Solver
+0:46 com.google.firebase:firebase-encoders-json
+0:46 firebase-encoders-proto
+422153:47 play-services-appset
+507162:46 Glide Annotations
+0:46 Glide Annotations
+0:46 Parcelize Runtime
+0:46 Kotlin Libraries bill-of-materials
+0:46 Android Support Library loader
+422153:47 billing-ktx
+0:46 Android Support Library Drawer Layout
+0:46 Compose Animation Core
+410741:47 Converter: Protocol Buffers
+48:42 vision-interfaces
+0:46 androidx.customview:poolingcontainer
+0:46 Android Support Library Cursor Adapter
+0:46 LiveData Core Kotlin Extensions
+0:46 DataStore
+0:46 androidx.databinding:viewbinding
+0:46 Room Kotlin Extensions
+0:46 AndroidX Futures Kotlin Extensions
+0:46 com.google.firebase:firebase-abt
+410741:47 kotlinx-coroutines-android
+0:46 Media3 common module
+507210:52 review-ktx
+0:46 Credentials
+0:46 firebase-encoders
+410741:47 coil-compose-base
+422153:47 play-services-measurement-base
+0:46 Compose Material Icons Core
+0:46 Media3 database module
+0:46 Saved State Compose
+0:46 Android Support Library Custom View
+0:46 Android Support VectorDrawable
+0:46 Lifecycle ViewModel Kotlin Extensions
+0:46 com.google.firebase:firebase-components
+0:46 Preferences DataStore Proto
+0:46 Material Adaptive Navigation Suite
+410741:47 Dagger
+422153:47 firebase-analytics
+0:46 Navigation Compose Hilt Integration
+0:46 SQLite Framework Integration
+507162:46 Glide GIF Decoder Library
+0:46 Glide GIF Decoder Library
+0:46 VersionedParcelable
+0:46 WorkManager Kotlin Extensions
+0:46 Lifecycle Process
+410741:47 kotlinx-coroutines-rx3
+0:46 Compose Material Ripple
+0:46 Compose Tooling
+0:46 com.google.firebase:firebase-installations
+0:46 Lifecycle Kotlin Extensions
+0:46 Android Support DynamicAnimation
+410741:47 Hilt Android
+0:46 Activity Kotlin Extensions
+0:46 Compose Geometry
+0:46 WorkManager Runtime
+0:46 Media3 DataSource module
+410741:47 kotlinx-serialization-json
+0:46 Kotlin Stdlib
+0:46 Lifecycle Runtime
+0:46 Tracing
+0:46 Android Lifecycle Extensions
+0:46 com.google.firebase:firebase-sessions
+410741:47 kotlinx-coroutines-core
+422153:47 play-services-ads-api
+0:46 Media3 decoder module
+0:46 Tracing Kotlin Extensions
+0:46 Media3 ExoPlayer module
+0:46 Compose Graphics
+0:46 Android Support Library core utils
+422153:47 play-services-places-placereport
+507264:680 STL
+93959:11358 safeparcel
+507946:731 UTF
+508679:11342 flatbuffers
+520023:2500 zlib
+522525:3182 PCRE
+525709:19442 ICU4C
+545153:1558 RE2
+546713:1481 darts_clone
+459198:1732 Protobuf Nano
+0:46 Compose Material Icons Extended
+410741:47 RxJava
+0:46 Compose Material Icons Core
+422153:47 play-services-measurement-sdk-api
+0:46 LiveData Kotlin Extensions
+0:46 androidx.privacysandbox.ads:ads-adservices-java
+0:46 Camera Core
+548196:81 Camera Core
+0:46 com.google.firebase:firebase-common
+0:46 JSpecify annotations
+0:46 kotlinx-datetime
+410741:47 Adapter: RxJava 3
+0:46 Android Resource Inspection - Annotations
+0:46 Navigation UI
+0:46 Room-Runtime
+0:46 Lifecycle ViewModel with SavedState
+0:46 Navigation Runtime Kotlin Extensions
+0:46 Compose Navigation
+0:46 WindowManager Core
+0:46 Compose Animation
+0:46 Compose Tooling Data
+0:46 Compose UI
+0:46 Accompanist Drawable Painter library
+0:46 Compose Foundation
+548279:44 Preferences External Protobuf
+0:46 Lifecycle ViewModel Compose
+0:46 Compose Animation
+0:46 Compose Material Icons Extended
+0:46 WindowManager Core
+0:46 Navigation UI Kotlin Extensions
+0:46 Preferences DataStore Core
+0:46 Profile Installer
+410741:47 kotlinx-serialization-core
+0:46 error-prone annotations
+0:46 Biometric
+0:46 Compose Runtime
+410741:47 RxAndroid
+0:46 Lifecycle Kotlin Extensions
+0:46 Android Support Library Local Broadcast Manager
+0:46 Compose Tooling
+422153:47 play-services-measurement-impl
+0:46 J2ObjC Annotations
+0:46 Lifecycle Service
+410741:47 coil-video
+0:46 Android Graphics Path
+0:46 Compose LiveData integration
+0:46 Material Adaptive
+0:46 Android Support Library Sliding Pane Layout
+422153:47 play-services-ads-identifier
+548325:1125 Checker Framework Utilities
+0:46 Compose UI Preview Tooling
+422153:47 play-services-oss-licenses
+549452:11365 absl
+0:46 Lifecycle LiveData Core
+0:46 Lifecycle ViewModel with SavedState
+0:46 Saved State Compose
+0:46 okio
+0:46 Compose Runtime Annotation
+0:46 Android Support Library Document File
+560819:43 Lottie
+0:46 Navigation Common
+0:46 com.google.android.datatransport:transport-runtime
+0:46 com.google.firebase:firebase-installations-interop
+0:46 Compose Unit
+0:46 Navigation Fragment Kotlin Extensions
+0:46 Android Support Library Interpolators
+0:46 Lifecycle ViewModel
+410741:47 kotlinx-coroutines-bom
+0:46 Android Support Library fragment
+507210:52 review
+410741:47 Hilt Core
+410741:47 kotlinx-serialization-bom
+0:46 Core Kotlin Extensions
+0:46 Navigation Common
+0:46 Compose Util
+0:46 Lifecycle Runtime Compose
+0:46 okio
+0:46 Lifecycle Runtime Compose
+0:46 Jetpack Compose Libraries BOM
+0:46 Lifecycle-Common
+0:46 Compose Material Components
+0:46 Annotation
+0:46 Compose UI Preview Tooling
+0:46 firebase-annotations
+0:46 WebKit
+0:46 Navigation Runtime
+0:46 Media3 ExoPlayer DASH module
+0:46 Emoji2 Views Helper
+0:46 kotlinx-datetime
+0:46 Compose Saveable
+0:46 Compose UI
+0:46 Compose ViewBinding
+0:46 Compose Animation Core
+0:46 Compose Material Ripple
+0:46 Preferences DataStore
+0:46 Saved State
+0:46 Saved State
+48:42 common
+422153:47 play-services-base
+0:46 Compose Layouts
+0:46 Compose Util
+0:46 Android Arch-Common
+507162:46 Glide
+0:46 Glide
+0:46 Room-Runtime
+422153:47 play-services-stats
+0:46 Media3 Extractor module
+422153:47 play-services-location
+0:46 Activity Compose
+0:46 Jetpack WindowManager library Core Extensions
+0:46 Compose Layouts
+0:46 Compose Material3 Components
+0:46 com.google.firebase:firebase-common-ktx
+410741:47 Retrofit
+0:46 Android Support CardView v7
+410741:47 Gson
+0:46 SQLite
+410741:47 kotlinx-coroutines-core
+0:46 Material Adaptive Navigation Suite
+0:46 collections
+560864:36 reactive-streams
+0:46 Android Support Library Coordinator Layout
+0:46 okhttp-logging-interceptor
+0:46 FindBugs-jsr305
+410741:47 JetBrains Java Annotations
+410741:47 Converter: Gson
+560902:42 getActivity/XXPermissions
+0:46 Navigation Hilt Extension
+410741:47 coil-base
+0:46 ViewPager2
+0:46 collections
+0:46 DataStore Core
+0:46 Navigation Fragment
+0:46 Privacy Sandbox for Ad Services
+0:46 Preferences DataStore Core
+0:46 SavedState Kotlin Extensions
+0:46 DataStore Core Okio
+0:46 AppCompat
+0:46 Tracing
+0:46 Lifecycle-Common
+507162:46 Glide Disk LRU Cache Library
+0:46 Glide Disk LRU Cache Library
+0:46 Media3 Container module
+422153:47 billing
+0:46 Material Adaptive
+48:42 vision-common
+0:46 Room-Common
+48:42 barcode-scanning-common
+0:46 Kotlin Stdlib Jdk7
+0:46 Kotlin Stdlib Jdk8
+0:46 Camera Lifecycle
+507210:52 core-common
+0:46 com.google.firebase:firebase-perf
+422153:47 play-services-measurement-api
+0:46 Android Support Library View Pager
+410741:47 kotlinx-serialization-core
+0:46 Room-Common
+0:46 Transition
+410741:47 coil-compose
+422153:47 firebase-measurement-connector
+93959:11358 FlatBuffers
+560946:12521 archive_patcher
+410741:47 kotlinx-coroutines-reactive
+0:46 com.google.android.datatransport:transport-api
+0:46 Android Support Library Print
+0:46 Preferences DataStore
+0:46 Navigation Runtime
+0:46 okhttp
+0:46 Compose Foundation
+0:46 Compose Runtime
+422153:47 play-services-basement
+0:46 com.google.firebase:firebase-config
+0:46 Lifecycle LiveData
+0:46 Lifecycle ViewModel Compose
+0:46 Android Support RecyclerView
+0:46 Compose Unit
+0:46 androidx.databinding.databinding-common
+0:46 Jakarta Dependency Injection
+0:46 WindowManager
+0:46 Camera View
+0:46 Collections Kotlin Extensions
+0:46 Lifecycle-Common for Java 8
+422153:47 image
+422153:47 play-services-measurement-sdk
+0:46 com.google.firebase:firebase-datatransport
+0:46 Activity
+410741:47 Dagger Lint Rules AAR Distribution
+0:46 com.google.firebase:firebase-config-interop
+0:46 Core
+410741:47 kotlinx-serialization-json

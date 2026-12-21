@@ -1,0 +1,78 @@
+.class Lcom/bytedance/sdk/openadsdk/dz/uef$2;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+# interfaces
+.implements Lcom/bytedance/sdk/openadsdk/xs/oa$uef;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/bytedance/sdk/openadsdk/dz/uef;->uef(Lcom/bytedance/sdk/openadsdk/core/model/gzw;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic moa:Lcom/bytedance/sdk/openadsdk/dz/uef;
+
+.field final synthetic oa:Lcom/bytedance/sdk/openadsdk/core/model/gzw;
+
+.field final synthetic uef:I
+
+.field final synthetic yo:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lcom/bytedance/sdk/openadsdk/dz/uef;ILcom/bytedance/sdk/openadsdk/core/model/gzw;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/bytedance/sdk/openadsdk/dz/uef$2;->moa:Lcom/bytedance/sdk/openadsdk/dz/uef;
+
+    .line 3
+    iput p2, p0, Lcom/bytedance/sdk/openadsdk/dz/uef$2;->uef:I
+
+    .line 5
+    iput-object p3, p0, Lcom/bytedance/sdk/openadsdk/dz/uef$2;->oa:Lcom/bytedance/sdk/openadsdk/core/model/gzw;
+
+    .line 7
+    iput-object p4, p0, Lcom/bytedance/sdk/openadsdk/dz/uef$2;->yo:Ljava/lang/String;
+
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public uef()V
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lcom/bytedance/sdk/openadsdk/dz/uef$2;->moa:Lcom/bytedance/sdk/openadsdk/dz/uef;
+
+    .line 3
+    iget v1, p0, Lcom/bytedance/sdk/openadsdk/dz/uef$2;->uef:I
+
+    .line 5
+    iget-object v2, p0, Lcom/bytedance/sdk/openadsdk/dz/uef$2;->oa:Lcom/bytedance/sdk/openadsdk/core/model/gzw;
+
+    .line 7
+    iget-object v3, p0, Lcom/bytedance/sdk/openadsdk/dz/uef$2;->yo:Ljava/lang/String;
+
+    .line 9
+    const/4 v4, 0x1
+
+    .line 10
+    invoke-static {v0, v1, v2, v3, v4}, Lcom/bytedance/sdk/openadsdk/dz/uef;->uef(Lcom/bytedance/sdk/openadsdk/dz/uef;ILcom/bytedance/sdk/openadsdk/core/model/gzw;Ljava/lang/String;Z)V
+
+    .line 13
+    return-void
+.end method

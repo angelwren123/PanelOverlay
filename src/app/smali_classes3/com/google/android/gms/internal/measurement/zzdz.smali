@@ -1,0 +1,63 @@
+.class final Lcom/google/android/gms/internal/measurement/zzdz;
+.super Lcom/google/android/gms/internal/measurement/zzdy$zza;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# instance fields
+.field private final synthetic zzc:Landroid/os/Bundle;
+
+.field private final synthetic zzd:Lcom/google/android/gms/internal/measurement/zzdy;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/internal/measurement/zzdy;Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    iput-object p2, p0, Lcom/google/android/gms/internal/measurement/zzdz;->zzc:Landroid/os/Bundle;
+
+    .line 3
+    iput-object p1, p0, Lcom/google/android/gms/internal/measurement/zzdz;->zzd:Lcom/google/android/gms/internal/measurement/zzdy;
+
+    .line 5
+    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/measurement/zzdy$zza;-><init>(Lcom/google/android/gms/internal/measurement/zzdy;)V
+
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final zza()V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/measurement/zzdz;->zzd:Lcom/google/android/gms/internal/measurement/zzdy;
+
+    .line 3
+    invoke-static {v0}, Lcom/google/android/gms/internal/measurement/zzdy;->zza(Lcom/google/android/gms/internal/measurement/zzdy;)Lcom/google/android/gms/internal/measurement/zzdj;
+
+    .line 6
+    move-result-object v0
+
+    .line 7
+    invoke-static {v0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 10
+    move-result-object v0
+
+    .line 11
+    check-cast v0, Lcom/google/android/gms/internal/measurement/zzdj;
+
+    .line 13
+    iget-object v1, p0, Lcom/google/android/gms/internal/measurement/zzdz;->zzc:Landroid/os/Bundle;
+
+    .line 15
+    iget-wide v2, p0, Lcom/google/android/gms/internal/measurement/zzdy$zza;->zza:J
+
+    .line 17
+    invoke-interface {v0, v1, v2, v3}, Lcom/google/android/gms/internal/measurement/zzdj;->setConditionalUserProperty(Landroid/os/Bundle;J)V
+
+    .line 20
+    return-void
+.end method

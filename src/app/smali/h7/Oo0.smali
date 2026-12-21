@@ -1,0 +1,124 @@
+.class public final Lh7/Oo0;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+# interfaces
+.implements Lg7/o0o0;
+
+
+# instance fields
+.field public final l:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ll5/o0;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    iput-object p1, p0, Lh7/Oo0;->l:Ljava/util/List;
+
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final OO(I)J
+    .locals 2
+
+    .line 1
+    if-nez p1, :cond_0
+
+    .line 3
+    const/4 p1, 0x1
+
+    .line 4
+    goto :goto_0
+
+    .line 5
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 6
+    :goto_0
+    invoke-static {p1}, Lm5/l1;->oo(Z)V
+
+    .line 9
+    const-wide/16 v0, 0x0
+
+    .line 11
+    return-wide v0
+.end method
+
+.method public final Oo0()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    return v0
+.end method
+
+.method public final o0(J)I
+    .locals 2
+
+    .line 1
+    const-wide/16 v0, 0x0
+
+    .line 3
+    cmp-long p1, p1, v0
+
+    .line 5
+    if-gez p1, :cond_0
+
+    .line 7
+    const/4 p1, 0x0
+
+    .line 8
+    return p1
+
+    .line 9
+    :cond_0
+    const/4 p1, -0x1
+
+    .line 10
+    return p1
+.end method
+
+.method public final oO(J)Ljava/util/List;
+    .locals 2
+
+    .line 1
+    const-wide/16 v0, 0x0
+
+    .line 3
+    cmp-long p1, p1, v0
+
+    .line 5
+    if-ltz p1, :cond_0
+
+    .line 7
+    iget-object p1, p0, Lh7/Oo0;->l:Ljava/util/List;
+
+    .line 9
+    return-object p1
+
+    .line 10
+    :cond_0
+    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    .line 12
+    return-object p1
+.end method

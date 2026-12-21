@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest android:compileSdkVersion="35" android:compileSdkVersionCodename="15" package="org.waxmoon.ext" platformBuildVersionCode="35" platformBuildVersionName="15"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:extractNativeLibs="false" />
+</manifest>

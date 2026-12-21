@@ -1,0 +1,109 @@
+.class public final Lkotlin/sequences/oo00;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+# interfaces
+.implements Lkotlin/sequences/l;
+
+
+# instance fields
+.field private final O:Llj/OoOoO;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Llj/OoOoO;"
+        }
+    .end annotation
+.end field
+
+.field private final o:Llj/o;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Llj/o;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Llj/o;Llj/OoOoO;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Llj/o;",
+            "Llj/OoOoO;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    const-string v0, "getInitialValue"
+
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l1I1;->OoOo(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    const-string v0, "getNextValue"
+
+    .line 8
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l1I1;->OoOo(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 14
+    iput-object p1, p0, Lkotlin/sequences/oo00;->o:Llj/o;
+
+    .line 16
+    iput-object p2, p0, Lkotlin/sequences/oo00;->O:Llj/OoOoO;
+
+    .line 18
+    return-void
+.end method
+
+.method public static final synthetic o0(Lkotlin/sequences/oo00;)Llj/o;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lkotlin/sequences/oo00;->o:Llj/o;
+
+    .line 3
+    return-object p0
+
+    nop
+.end method
+
+.method public static final synthetic oo(Lkotlin/sequences/oo00;)Llj/OoOoO;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lkotlin/sequences/oo00;->O:Llj/OoOoO;
+
+    .line 3
+    return-object p0
+
+    nop
+.end method
+
+
+# virtual methods
+.method public iterator()Ljava/util/Iterator;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Iterator<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lkotlin/sequences/oo00$o;
+
+    .line 3
+    invoke-direct {v0, p0}, Lkotlin/sequences/oo00$o;-><init>(Lkotlin/sequences/oo00;)V
+
+    .line 6
+    return-object v0
+.end method

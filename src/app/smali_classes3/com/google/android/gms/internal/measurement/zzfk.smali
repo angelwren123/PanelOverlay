@@ -1,0 +1,75 @@
+.class final Lcom/google/android/gms/internal/measurement/zzfk;
+.super Lcom/google/android/gms/internal/measurement/zzdy$zza;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# instance fields
+.field private final synthetic zzc:Landroid/app/Activity;
+
+.field private final synthetic zzd:Lcom/google/android/gms/internal/measurement/zzdy$zzd;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/internal/measurement/zzdy$zzd;Landroid/app/Activity;)V
+    .locals 0
+
+    .line 1
+    iput-object p2, p0, Lcom/google/android/gms/internal/measurement/zzfk;->zzc:Landroid/app/Activity;
+
+    .line 3
+    iput-object p1, p0, Lcom/google/android/gms/internal/measurement/zzfk;->zzd:Lcom/google/android/gms/internal/measurement/zzdy$zzd;
+
+    .line 5
+    iget-object p1, p1, Lcom/google/android/gms/internal/measurement/zzdy$zzd;->zza:Lcom/google/android/gms/internal/measurement/zzdy;
+
+    .line 7
+    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/measurement/zzdy$zza;-><init>(Lcom/google/android/gms/internal/measurement/zzdy;)V
+
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final zza()V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/measurement/zzfk;->zzd:Lcom/google/android/gms/internal/measurement/zzdy$zzd;
+
+    .line 3
+    iget-object v0, v0, Lcom/google/android/gms/internal/measurement/zzdy$zzd;->zza:Lcom/google/android/gms/internal/measurement/zzdy;
+
+    .line 5
+    invoke-static {v0}, Lcom/google/android/gms/internal/measurement/zzdy;->zza(Lcom/google/android/gms/internal/measurement/zzdy;)Lcom/google/android/gms/internal/measurement/zzdj;
+
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-static {v0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 12
+    move-result-object v0
+
+    .line 13
+    check-cast v0, Lcom/google/android/gms/internal/measurement/zzdj;
+
+    .line 15
+    iget-object v1, p0, Lcom/google/android/gms/internal/measurement/zzfk;->zzc:Landroid/app/Activity;
+
+    .line 17
+    invoke-static {v1}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+
+    .line 20
+    move-result-object v1
+
+    .line 21
+    iget-wide v2, p0, Lcom/google/android/gms/internal/measurement/zzdy$zza;->zzb:J
+
+    .line 23
+    invoke-interface {v0, v1, v2, v3}, Lcom/google/android/gms/internal/measurement/zzdj;->onActivityPaused(Lcom/google/android/gms/dynamic/IObjectWrapper;J)V
+
+    .line 26
+    return-void
+.end method

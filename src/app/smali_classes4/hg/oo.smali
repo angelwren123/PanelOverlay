@@ -1,0 +1,403 @@
+.class public Lhg/oo;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# static fields
+.field public static final o0:[Ljava/lang/String;
+
+
+# instance fields
+.field public final O:Ljava/lang/String;
+
+.field public final o:Landroid/content/SharedPreferences;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 1
+    const-string v0, "GCM"
+
+    .line 3
+    const-string v1, ""
+
+    .line 5
+    const-string v2, "*"
+
+    .line 7
+    const-string v3, "FCM"
+
+    .line 9
+    filled-new-array {v2, v3, v0, v1}, [Ljava/lang/String;
+
+    .line 12
+    move-result-object v0
+
+    .line 13
+    sput-object v0, Lhg/oo;->o0:[Ljava/lang/String;
+
+    .line 15
+    return-void
+
+    nop
+.end method
+
+.method public constructor <init>(Laf/oOoO;)V
+    .locals 3
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    invoke-virtual {p1}, Laf/oOoO;->o()V
+
+    .line 3
+    iget-object v0, p1, Laf/oOoO;->o:Landroid/content/Context;
+
+    .line 4
+    const-string v1, "com.google.android.gms.appid"
+
+    const/4 v2, 0x0
+
+    .line 5
+    invoke-virtual {v0, v1, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lhg/oo;->o:Landroid/content/SharedPreferences;
+
+    .line 6
+    invoke-virtual {p1}, Laf/oOoO;->o()V
+
+    .line 7
+    iget-object v0, p1, Laf/oOoO;->o0:Laf/O0O0O;
+
+    .line 8
+    iget-object v1, v0, Laf/O0O0O;->oO:Ljava/lang/String;
+
+    if-eqz v1, :cond_0
+
+    goto :goto_1
+
+    .line 9
+    :cond_0
+    invoke-virtual {p1}, Laf/oOoO;->o()V
+
+    .line 10
+    iget-object v1, v0, Laf/O0O0O;->O:Ljava/lang/String;
+
+    .line 11
+    const-string p1, "1:"
+
+    invoke-virtual {v1, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    const-string p1, "2:"
+
+    invoke-virtual {v1, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    goto :goto_1
+
+    .line 12
+    :cond_1
+    const-string p1, ":"
+
+    invoke-virtual {v1, p1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 13
+    array-length v0, p1
+
+    const/4 v1, 0x4
+
+    const/4 v2, 0x0
+
+    if-eq v0, v1, :cond_2
+
+    :goto_0
+    move-object v1, v2
+
+    goto :goto_1
+
+    :cond_2
+    const/4 v0, 0x1
+
+    .line 14
+    aget-object v1, p1, v0
+
+    .line 15
+    invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_3
+
+    goto :goto_0
+
+    .line 16
+    :cond_3
+    :goto_1
+    iput-object v1, p0, Lhg/oo;->O:Ljava/lang/String;
+
+    return-void
+
+    nop
+.end method
+
+.method public constructor <init>(Landroid/content/SharedPreferences;Ljava/lang/String;)V
+    .locals 0
+
+    .line 17
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 18
+    iput-object p1, p0, Lhg/oo;->o:Landroid/content/SharedPreferences;
+
+    .line 19
+    iput-object p2, p0, Lhg/oo;->O:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final o()Ljava/lang/String;
+    .locals 7
+
+    .line 1
+    iget-object v0, p0, Lhg/oo;->o:Landroid/content/SharedPreferences;
+
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iget-object v1, p0, Lhg/oo;->o:Landroid/content/SharedPreferences;
+
+    .line 6
+    const-string v2, "|S||P|"
+
+    .line 8
+    const/4 v3, 0x0
+
+    .line 9
+    invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 12
+    move-result-object v1
+
+    .line 13
+    if-nez v1, :cond_0
+
+    .line 15
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 16
+    return-object v3
+
+    .line 17
+    :catchall_0
+    move-exception v1
+
+    .line 18
+    goto :goto_3
+
+    .line 19
+    :cond_0
+    const/16 v2, 0x8
+
+    .line 21
+    :try_start_1
+    invoke-static {v1, v2}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+
+    .line 24
+    move-result-object v1
+
+    .line 25
+    const-string v4, "RSA"
+
+    .line 27
+    invoke-static {v4}, Ljava/security/KeyFactory;->getInstance(Ljava/lang/String;)Ljava/security/KeyFactory;
+
+    .line 30
+    move-result-object v4
+
+    .line 31
+    new-instance v5, Ljava/security/spec/X509EncodedKeySpec;
+
+    .line 33
+    invoke-direct {v5, v1}, Ljava/security/spec/X509EncodedKeySpec;-><init>([B)V
+
+    .line 36
+    invoke-virtual {v4, v5}, Ljava/security/KeyFactory;->generatePublic(Ljava/security/spec/KeySpec;)Ljava/security/PublicKey;
+
+    .line 39
+    move-result-object v1
+    :try_end_1
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_1 .. :try_end_1} :catch_2
+    .catch Ljava/security/spec/InvalidKeySpecException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/security/NoSuchAlgorithmException; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 40
+    goto :goto_1
+
+    .line 41
+    :catch_0
+    move-exception v1
+
+    .line 42
+    goto :goto_0
+
+    .line 43
+    :catch_1
+    move-exception v1
+
+    .line 44
+    goto :goto_0
+
+    .line 45
+    :catch_2
+    move-exception v1
+
+    .line 46
+    :goto_0
+    :try_start_2
+    const-string v4, "ContentValues"
+
+    .line 48
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    .line 50
+    const-string v6, "Invalid key stored "
+
+    .line 52
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 55
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 58
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 61
+    move-result-object v1
+
+    .line 62
+    invoke-static {v4, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 65
+    move-object v1, v3
+
+    .line 66
+    :goto_1
+    if-nez v1, :cond_1
+
+    .line 68
+    monitor-exit v0
+
+    .line 69
+    return-object v3
+
+    .line 70
+    :cond_1
+    invoke-interface {v1}, Ljava/security/Key;->getEncoded()[B
+
+    .line 73
+    move-result-object v1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 74
+    :try_start_3
+    const-string v4, "SHA1"
+
+    .line 76
+    invoke-static {v4}, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+
+    .line 79
+    move-result-object v4
+
+    .line 80
+    invoke-virtual {v4, v1}, Ljava/security/MessageDigest;->digest([B)[B
+
+    .line 83
+    move-result-object v1
+
+    .line 84
+    const/4 v4, 0x0
+
+    .line 85
+    aget-byte v5, v1, v4
+
+    .line 87
+    and-int/lit8 v5, v5, 0xf
+
+    .line 89
+    add-int/lit8 v5, v5, 0x70
+
+    .line 91
+    and-int/lit16 v5, v5, 0xff
+
+    .line 93
+    int-to-byte v5, v5
+
+    .line 94
+    aput-byte v5, v1, v4
+
+    .line 96
+    const/16 v5, 0xb
+
+    .line 98
+    invoke-static {v1, v4, v2, v5}, Landroid/util/Base64;->encodeToString([BIII)Ljava/lang/String;
+
+    .line 101
+    move-result-object v3
+    :try_end_3
+    .catch Ljava/security/NoSuchAlgorithmException; {:try_start_3 .. :try_end_3} :catch_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    .line 102
+    goto :goto_2
+
+    .line 103
+    :catch_3
+    :try_start_4
+    const-string v1, "ContentValues"
+
+    .line 105
+    const-string v2, "Unexpected error, device missing required algorithms"
+
+    .line 107
+    invoke-static {v1, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 110
+    :goto_2
+    monitor-exit v0
+
+    .line 111
+    return-object v3
+
+    .line 112
+    :goto_3
+    monitor-exit v0
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+
+    .line 113
+    throw v1
+
+    nop
+.end method

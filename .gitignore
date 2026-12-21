@@ -8,21 +8,28 @@
 .env.*
 !.env.example
 
-# Built / packaged artifacts
+# Build outputs
+/build/
+/dist/
+/keystore/
+src/**/build/
+*.orig
 *.apk
 *.apkm
 *.aab
 *.dex
 *.idsig
+*.jks
+*.keystore
 
-# Reverse-engineering dumps of the target APK (large, regenerated locally)
-original.apk
-raw/
-unpacked/
-apktool/
-apktool_core/
-apktool_engine/
-jadx/
-jadx_core/
-jadx_engine/
-jadx_ext/
+# Local reverse-engineering inputs and analysis dumps
+/original.apk
+/raw/
+/unpacked/
+/jadx/
+/jadx_core/
+/jadx_engine/
+/jadx_ext/
+/apktool/
+/apktool_core/
+/apktool_engine/

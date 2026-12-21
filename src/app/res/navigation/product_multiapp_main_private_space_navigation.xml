@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/private_space_router_navigation" app:startDestination="@id/private_space_router_main"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="private_space" android:name="org.waxmoon.play.product.ma.ui.page.privateSpace.PrivateSpaceMainFragment" android:id="@id/private_space_router_main">
+        <deepLink app:uri="moon://main.transfer.ma/privatespace" />
+    </fragment>
+    <dialog android:label="private_space_dialog_education" android:name="org.waxmoon.play.product.ma.ui.page.privateSpace.dialog.EducationBottomSheetDialogFragment" android:id="@id/private_Space_education_dialog" />
+    <action android:id="@id/private_space_action_global_education_dialog" app:destination="@id/private_Space_education_dialog" />
+</navigation>

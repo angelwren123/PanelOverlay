@@ -1,0 +1,44 @@
+.class public final Lc/oo00;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+# interfaces
+.implements Lc/_11l;
+
+
+# static fields
+.field public static final o:Lc/oo00;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lc/oo00;
+
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    sput-object v0, Lc/oo00;->o:Lc/oo00;
+
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final O()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final cancel()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method

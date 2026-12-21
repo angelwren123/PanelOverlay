@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxWidth="640.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:paddingTop="12.0dp" android:paddingBottom="4.0dp" android:minHeight="56.0dp" style="@style/CoreDesignSystemTheme.Widget.LinearLayout.ListItem.TwoLine.More">
+        <ImageView android:id="@id/drawer_theme_image_lead" android:src="@drawable/product_multiapp_main_ic_theme_selector_palette" style="@style/CoreDesignSystemTheme.Widget.ImageView.ListItem.Icon" />
+        <LinearLayout style="@style/CoreDesignSystemTheme.Widget.LinearLayout.ListItem.TextBox.Stretch">
+            <TextView android:text="@string/product_multiapp_main_appearance_colors" android:paddingStart="0.0dp" android:paddingEnd="16.0dp" style="@style/CoreDesignSystemTheme.Widget.TextView.ListItem.Title" />
+            <TextView android:text="@string/product_multiapp_main_appearance_colors_description" android:paddingStart="0.0dp" android:paddingEnd="16.0dp" style="@style/CoreDesignSystemTheme.Widget.TextView.ListItem.Description" />
+        </LinearLayout>
+    </LinearLayout>
+    <HorizontalScrollView android:id="@id/drawer_theme_color_scroll" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:overScrollMode="ifContentScrolls" android:layout_marginStart="56.0dp">
+        <LinearLayout android:orientation="horizontal" android:id="@id/drawer_theme_color_linear_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="0.0dp" android:paddingEnd="20.0dp" style="@style/CoreDesignSystemTheme.Widget.LinearLayout.ListItem.TextBox" />
+    </HorizontalScrollView>
+    <HorizontalScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:overScrollMode="ifContentScrolls" android:layout_marginStart="56.0dp">
+        <com.google.android.material.button.MaterialButtonToggleGroup android:id="@id/drawer_theme_toggle_night_settings" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="0.0dp" android:paddingEnd="24.0dp" app:selectionRequired="true" app:singleSelection="true">
+            <com.google.android.material.button.MaterialButton android:id="@id/drawer_theme_toggle_button_theme_auto" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/product_multiapp_main_appearance_night_mode_auto" style="@style/CoreDesignSystemTheme.Widget.Button.OutlinedButton" />
+            <com.google.android.material.button.MaterialButton android:id="@id/drawer_theme_toggle_button_theme_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/product_multiapp_main_appearance_night_mode_on" style="@style/CoreDesignSystemTheme.Widget.Button.OutlinedButton" />
+            <com.google.android.material.button.MaterialButton android:id="@id/drawer_theme_toggle_button_theme_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/product_multiapp_main_appearance_night_mode_off" style="@style/CoreDesignSystemTheme.Widget.Button.OutlinedButton" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+    </HorizontalScrollView>
+</LinearLayout>

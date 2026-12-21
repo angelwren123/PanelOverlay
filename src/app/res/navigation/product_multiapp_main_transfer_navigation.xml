@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/tran_file_router_navigation" app:startDestination="@id/router_file_tran"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="FileTranMain" android:name="org.waxmoon.play.product.ma.ui.page.router.fileTransfer.FileTranMainFragment" android:id="@id/router_file_tran">
+        <deepLink app:uri="moon://main.transfer.ma/filetran" />
+    </fragment>
+    <fragment android:label="FileTranListToSend" android:name="org.waxmoon.play.product.ma.ui.page.router.fileTransfer.FileTranListToSendFragment" android:id="@id/router_file_tran_list_tosend">
+        <deepLink app:uri="moon://main.transfer.ma/filetrantosend" />
+    </fragment>
+    <fragment android:label="FileTranListSending" android:name="org.waxmoon.play.product.ma.ui.page.router.fileTransfer.FileTranListSendingFragment" android:id="@id/router_file_tran_list_sending">
+        <deepLink app:uri="moon://main.transfer.ma/filetransending" />
+    </fragment>
+    <fragment android:label="FileTranReceive" android:name="org.waxmoon.play.product.ma.ui.page.router.fileTransfer.FileTranReceiveFragment" android:id="@id/router_file_tran_receive">
+        <argument android:name="localData" android:defaultValue="false" app:argType="boolean" />
+        <deepLink app:uri="moon://main.transfer.ma/filetranreceive?localData={localData}" />
+    </fragment>
+</navigation>

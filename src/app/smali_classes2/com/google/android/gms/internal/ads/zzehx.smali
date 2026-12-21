@@ -1,0 +1,68 @@
+.class final synthetic Lcom/google/android/gms/internal/ads/zzehx;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzfok;
+
+
+# static fields
+.field static final synthetic zza:Lcom/google/android/gms/internal/ads/zzehx;
+
+
+# direct methods
+.method public static synthetic constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/ads/zzehx;
+
+    .line 3
+    invoke-direct {v0}, Lcom/google/android/gms/internal/ads/zzehx;-><init>()V
+
+    .line 6
+    sput-object v0, Lcom/google/android/gms/internal/ads/zzehx;->zza:Lcom/google/android/gms/internal/ads/zzehx;
+
+    .line 8
+    return-void
+.end method
+
+.method private synthetic constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic zza(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    check-cast p1, Lorg/json/JSONObject;
+
+    .line 3
+    const-string v0, "Ad request signals:"
+
+    .line 5
+    invoke-static {v0}, Lcom/google/android/gms/ads/internal/util/zze;->zza(Ljava/lang/String;)V
+
+    .line 8
+    const/4 v0, 0x2
+
+    .line 9
+    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->toString(I)Ljava/lang/String;
+
+    .line 12
+    move-result-object v0
+
+    .line 13
+    invoke-static {v0}, Lcom/google/android/gms/ads/internal/util/zze;->zza(Ljava/lang/String;)V
+
+    .line 16
+    return-object p1
+.end method

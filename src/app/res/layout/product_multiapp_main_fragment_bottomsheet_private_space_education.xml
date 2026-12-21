@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/private_space_education_linear_container" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="?textAppearanceTitleLarge" android:textColor="?colorOnSurface" android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/product_multiapp_main_private_space_education_title" android:singleLine="true" android:textAlignment="center" />
+        <TextView android:textAppearance="?textAppearanceBodyMedium" android:textColor="?colorOnSurfaceVariant" android:paddingTop="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/product_multiapp_main_private_space_hide_apps_summary" />
+    </LinearLayout>
+    <com.google.android.material.divider.MaterialDivider android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="24.0dp">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/private_space_linear_feedback_container" android:paddingTop="16.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout style="@style/product_multiapp_main_PrivateSpaceSetupBulletPointLayoutStyle">
+                    <ImageView android:id="@id/private_space_lockIcon" android:src="@drawable/product_multiapp_main_ic_counter_1_24dp" style="@style/product_multiapp_main_PrivateSpaceBulletPointIconStyle" />
+                    <TextView android:text="@string/product_multiapp_main_private_space_separate_account_text" android:layout_toEndOf="@id/private_space_lockIcon" style="@style/product_multiapp_main_PrivateSpaceBulletPointTextFontStyle" />
+                </RelativeLayout>
+                <RelativeLayout style="@style/product_multiapp_main_PrivateSpaceSetupBulletPointLayoutStyle">
+                    <ImageView android:id="@id/private_space_bellIcon" android:src="@drawable/product_multiapp_main_ic_counter_2_24dp" style="@style/product_multiapp_main_PrivateSpaceBulletPointIconStyle" />
+                    <TextView android:text="@string/product_multiapp_main_private_space_protected_lock_text" android:layout_toEndOf="@id/private_space_bellIcon" style="@style/product_multiapp_main_PrivateSpaceBulletPointTextFontStyle" />
+                </RelativeLayout>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/product_multiapp_main_PrivateSpaceSetupBulletPointLayoutStyle">
+                    <ImageView android:id="@id/private_space_appsIcon" android:src="@drawable/product_multiapp_main_ic_counter_3_24dp" style="@style/product_multiapp_main_PrivateSpaceBulletPointIconStyle" />
+                    <TextView android:text="@string/product_multiapp_main_private_space_install_apps_text" android:layout_toEndOf="@id/private_space_appsIcon" style="@style/product_multiapp_main_PrivateSpaceBulletPointTextFontStyle" />
+                </RelativeLayout>
+                <RelativeLayout style="@style/product_multiapp_main_PrivateSpaceSetupBulletPointLayoutStyle">
+                    <ImageView android:id="@id/private_space_infoIcon" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/product_multiapp_main_ic_info_outline_24dp" style="@style/product_multiapp_main_PrivateSpaceBulletPointIconStyle" />
+                    <TextView android:textSize="14.0sp" android:id="@id/private_space_info" android:text="@string/product_multiapp_main_private_space_apps_permission_text" android:layout_toEndOf="@id/private_space_infoIcon" style="@style/product_multiapp_main_PrivateSpaceBulletPointTextFontStyle" />
+                    <TextView android:id="@id/private_space_learn_more" android:paddingTop="24.0dp" android:visibility="gone" android:layout_below="@id/private_space_info" android:paddingStart="16.0dp" android:layout_alignStart="@id/private_space_info" style="@style/product_multiapp_main_PrivateSpaceSetupSubHeaderStyle" />
+                </RelativeLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

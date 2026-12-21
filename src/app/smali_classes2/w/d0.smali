@@ -1,0 +1,49 @@
+.class public final Lw/d0;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# instance fields
+.field private final O:Lw/k0;
+
+.field private final o:Lw/_o;
+
+
+# direct methods
+.method public constructor <init>(Lw/_o;Lw/k0;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    iput-object p1, p0, Lw/d0;->o:Lw/_o;
+
+    .line 6
+    iput-object p2, p0, Lw/d0;->O:Lw/k0;
+
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final O()Lw/k0;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lw/d0;->O:Lw/k0;
+
+    .line 3
+    return-object v0
+.end method
+
+.method public final o()Lw/_o;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lw/d0;->o:Lw/_o;
+
+    .line 3
+    return-object v0
+.end method

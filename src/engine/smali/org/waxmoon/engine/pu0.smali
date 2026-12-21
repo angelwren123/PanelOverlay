@@ -1,0 +1,36 @@
+.class public final synthetic Lorg/waxmoon/engine/pu0;
+.super Ljava/lang/Object;
+.source "r8-map-id-cb4f29db2aedfd2b2289df293f350c67b3dd067b8f47a4884fc933d38310d12d"
+
+# interfaces
+.implements Lorg/waxmoon/engine/e00;
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final v(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lorg/waxmoon/engine/lh0;
+
+    .line 3
+    invoke-static {p1}, Lorg/waxmoon/engine/qu0;->a(Lorg/waxmoon/engine/lh0;)Lorg/waxmoon/engine/ws1;
+
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method

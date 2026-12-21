@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/margin_small" android:layout_marginEnd="@dimen/margin_small" style="@style/CoreDesignSystemTheme.Moon.SpaceCard"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <org.waxmoon.play.core.designSystem.widget.CornerLabelView android:id="@id/virtual_space_card_label" android:layout_width="wrap_content" android:layout_height="wrap_content" app:clvFillColor="?colorPrimary" style="@style/CornerLabelView.Default" />
+    <androidx.compose.ui.platform.ComposeView android:layout_gravity="end|top" android:id="@id/virtual_space_card_menu" android:layout_width="32.0dp" android:layout_height="32.0dp" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <androidx.compose.ui.platform.ComposeView android:id="@id/virtual_space_card_apps" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_large" />
+</androidx.cardview.widget.CardView>

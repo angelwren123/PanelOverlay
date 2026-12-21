@@ -1,0 +1,136 @@
+.class public final Lkp/II;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# static fields
+.field private static O:Llj/lI;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Llj/lI;"
+        }
+    .end annotation
+.end field
+
+.field public static final o:Lkp/II;
+
+.field private static o0:Llj/lI;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Llj/lI;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    new-instance v0, Lkp/II;
+
+    .line 3
+    invoke-direct {v0}, Lkp/II;-><init>()V
+
+    .line 6
+    sput-object v0, Lkp/II;->o:Lkp/II;
+
+    .line 8
+    new-instance v0, Lkp/Il;
+
+    .line 10
+    const/4 v1, 0x0
+
+    .line 11
+    invoke-direct {v0, v1}, Lkp/Il;-><init>(I)V
+
+    .line 14
+    const v1, -0x3cabcfe7
+
+    .line 17
+    const/4 v2, 0x0
+
+    .line 18
+    invoke-static {v1, v2, v0}, Ls0/l;->O(IZLjava/lang/Object;)Ls0/o0;
+
+    .line 21
+    move-result-object v0
+
+    .line 22
+    sput-object v0, Lkp/II;->O:Llj/lI;
+
+    .line 24
+    new-instance v0, Lkp/Il;
+
+    .line 26
+    const/4 v1, 0x1
+
+    .line 27
+    invoke-direct {v0, v1}, Lkp/Il;-><init>(I)V
+
+    .line 30
+    const v1, -0x78762293
+
+    .line 33
+    invoke-static {v1, v2, v0}, Ls0/l;->O(IZLjava/lang/Object;)Ls0/o0;
+
+    .line 36
+    move-result-object v0
+
+    .line 37
+    sput-object v0, Lkp/II;->o0:Llj/lI;
+
+    .line 39
+    return-void
+
+    nop
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final O()Llj/lI;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Llj/lI;"
+        }
+    .end annotation
+
+    .line 1
+    sget-object v0, Lkp/II;->o0:Llj/lI;
+
+    .line 3
+    return-object v0
+
+    nop
+.end method
+
+.method public final o()Llj/lI;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Llj/lI;"
+        }
+    .end annotation
+
+    .line 1
+    sget-object v0, Lkp/II;->O:Llj/lI;
+
+    .line 3
+    return-object v0
+
+    nop
+.end method

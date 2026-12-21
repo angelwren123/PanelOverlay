@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="1.0dp" android:top="1.0dp" android:right="1.0dp" android:bottom="1.0dp">
+        <shape android:shape="oval">
+            <solid android:color="#66303030" />
+            <size android:height="48.0dp" android:width="48.0dp" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:id="@id/icon_selection_check" android:drawable="@drawable/core_designsystem_ic_check_white_anim" />
+</layer-list>

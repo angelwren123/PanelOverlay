@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/margin_max_dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textStyle="bold" android:id="@id/license_desc_header" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/license_desc_icon" android:layout_width="96.0dp" android:layout_height="96.0dp" />
+            <View android:layout_width="12.0dp" android:layout_height="12.0dp" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0sp" android:id="@id/license_desc_email" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <View android:layout_width="1.0dp" android:layout_height="12.0dp" />
+                <TextView android:textSize="12.0sp" android:id="@id/license_desc_website" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:layout_width="wrap_content" android:layout_height="8.0dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/license_input_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/license_key_hint" android:layout_marginStart="8.0dp" app:endIconMode="clear_text" app:errorEnabled="false" app:placeholderText="" style="?textInputOutlinedStyle">
+                <com.google.android.material.textfield.TextInputEditText android:id="@id/license_input" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+        <TextView android:id="@id/license_expire_time_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <View android:layout_width="wrap_content" android:layout_height="8.0dp" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.core.widget.ContentLoadingProgressBar android:layout_gravity="center" android:id="@id/license_loading_bar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" style="?android:progressBarStyleLarge" />
+            <com.google.android.material.button.MaterialButton android:id="@id/license_finish" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Done" />
+            <com.google.android.material.button.MaterialButton android:id="@id/license_activate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Activate" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

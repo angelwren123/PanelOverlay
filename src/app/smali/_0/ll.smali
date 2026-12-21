@@ -1,0 +1,46 @@
+.class public abstract L_0/ll;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# static fields
+.field private static final O:[F
+
+.field private static final o:L_0/_____;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, L_0/_____;
+
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, L_0/_____;-><init>(I)V
+
+    .line 7
+    sput-object v0, L_0/ll;->o:L_0/_____;
+
+    .line 9
+    new-array v0, v1, [F
+
+    .line 11
+    sput-object v0, L_0/ll;->O:[F
+
+    .line 13
+    return-void
+.end method
+
+.method public static final o()[F
+    .locals 1
+
+    .line 1
+    sget-object v0, L_0/ll;->O:[F
+
+    .line 3
+    return-object v0
+.end method

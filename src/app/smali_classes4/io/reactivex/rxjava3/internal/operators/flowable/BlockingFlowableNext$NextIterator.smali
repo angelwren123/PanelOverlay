@@ -1,0 +1,392 @@
+.class final Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+# interfaces
+.implements Ljava/util/Iterator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "NextIterator"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ljava/util/Iterator<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field private error:Ljava/lang/Throwable;
+
+.field private hasNext:Z
+
+.field private isNextConsumed:Z
+
+.field private final items:Lpl/o0;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lpl/o0;"
+        }
+    .end annotation
+.end field
+
+.field private next:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TT;"
+        }
+    .end annotation
+.end field
+
+.field private started:Z
+
+.field private final subscriber:Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextSubscriber;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextSubscriber<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lpl/o0;Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextSubscriber;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lpl/o0;",
+            "Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextSubscriber<",
+            "TT;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    const/4 v0, 0x1
+
+    .line 5
+    iput-boolean v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->hasNext:Z
+
+    .line 7
+    iput-boolean v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->isNextConsumed:Z
+
+    .line 9
+    iput-object p1, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->items:Lpl/o0;
+
+    .line 11
+    iput-object p2, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->subscriber:Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextSubscriber;
+
+    .line 13
+    return-void
+
+    nop
+.end method
+
+.method private moveToNext()Z
+    .locals 4
+
+    .line 1
+    :try_start_0
+    iget-boolean v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->started:Z
+
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-nez v0, :cond_0
+
+    .line 6
+    iput-boolean v1, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->started:Z
+
+    .line 8
+    iget-object v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->subscriber:Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextSubscriber;
+
+    .line 10
+    invoke-virtual {v0}, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextSubscriber;->setWaiting()V
+
+    .line 13
+    iget-object v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->items:Lpl/o0;
+
+    .line 15
+    invoke-static {v0}, Lio/reactivex/rxjava3/core/Flowable;->fromPublisher(Lpl/o0;)Lio/reactivex/rxjava3/core/Flowable;
+
+    .line 18
+    move-result-object v0
+
+    .line 19
+    invoke-virtual {v0}, Lio/reactivex/rxjava3/core/Flowable;->materialize()Lio/reactivex/rxjava3/core/Flowable;
+
+    .line 22
+    move-result-object v0
+
+    .line 23
+    iget-object v2, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->subscriber:Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextSubscriber;
+
+    .line 25
+    invoke-virtual {v0, v2}, Lio/reactivex/rxjava3/core/Flowable;->subscribe(Lio/reactivex/rxjava3/core/FlowableSubscriber;)V
+
+    .line 28
+    goto :goto_0
+
+    .line 29
+    :catch_0
+    move-exception v0
+
+    .line 30
+    goto :goto_1
+
+    .line 31
+    :cond_0
+    :goto_0
+    iget-object v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->subscriber:Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextSubscriber;
+
+    .line 33
+    invoke-virtual {v0}, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextSubscriber;->takeNext()Lio/reactivex/rxjava3/core/Notification;
+
+    .line 36
+    move-result-object v0
+
+    .line 37
+    invoke-virtual {v0}, Lio/reactivex/rxjava3/core/Notification;->isOnNext()Z
+
+    .line 40
+    move-result v2
+
+    .line 41
+    const/4 v3, 0x0
+
+    .line 42
+    if-eqz v2, :cond_1
+
+    .line 44
+    iput-boolean v3, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->isNextConsumed:Z
+
+    .line 46
+    invoke-virtual {v0}, Lio/reactivex/rxjava3/core/Notification;->getValue()Ljava/lang/Object;
+
+    .line 49
+    move-result-object v0
+
+    .line 50
+    iput-object v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->next:Ljava/lang/Object;
+
+    .line 52
+    return v1
+
+    .line 53
+    :cond_1
+    iput-boolean v3, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->hasNext:Z
+
+    .line 55
+    invoke-virtual {v0}, Lio/reactivex/rxjava3/core/Notification;->isOnComplete()Z
+
+    .line 58
+    move-result v1
+
+    .line 59
+    if-eqz v1, :cond_2
+
+    .line 61
+    return v3
+
+    .line 62
+    :cond_2
+    invoke-virtual {v0}, Lio/reactivex/rxjava3/core/Notification;->getError()Ljava/lang/Throwable;
+
+    .line 65
+    move-result-object v0
+
+    .line 66
+    iput-object v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->error:Ljava/lang/Throwable;
+
+    .line 68
+    invoke-static {v0}, Lio/reactivex/rxjava3/internal/util/ExceptionHelper;->wrapOrThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    .line 71
+    move-result-object v0
+
+    .line 72
+    throw v0
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 73
+    :goto_1
+    iget-object v1, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->subscriber:Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextSubscriber;
+
+    .line 75
+    invoke-virtual {v1}, Lio/reactivex/rxjava3/subscribers/DisposableSubscriber;->dispose()V
+
+    .line 78
+    iput-object v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->error:Ljava/lang/Throwable;
+
+    .line 80
+    invoke-static {v0}, Lio/reactivex/rxjava3/internal/util/ExceptionHelper;->wrapOrThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    .line 83
+    move-result-object v0
+
+    .line 84
+    throw v0
+.end method
+
+
+# virtual methods
+.method public hasNext()Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->error:Ljava/lang/Throwable;
+
+    .line 3
+    if-nez v0, :cond_3
+
+    .line 5
+    iget-boolean v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->hasNext:Z
+
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    if-nez v0, :cond_0
+
+    .line 10
+    return v1
+
+    .line 11
+    :cond_0
+    iget-boolean v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->isNextConsumed:Z
+
+    .line 13
+    if-eqz v0, :cond_2
+
+    .line 15
+    invoke-direct {p0}, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->moveToNext()Z
+
+    .line 18
+    move-result v0
+
+    .line 19
+    if-eqz v0, :cond_1
+
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :cond_1
+    return v1
+
+    .line 23
+    :cond_2
+    :goto_0
+    const/4 v0, 0x1
+
+    .line 24
+    return v0
+
+    .line 25
+    :cond_3
+    invoke-static {v0}, Lio/reactivex/rxjava3/internal/util/ExceptionHelper;->wrapOrThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    .line 28
+    move-result-object v0
+
+    .line 29
+    throw v0
+
+    nop
+.end method
+
+.method public next()Ljava/lang/Object;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->error:Ljava/lang/Throwable;
+
+    .line 3
+    if-nez v0, :cond_1
+
+    .line 5
+    invoke-virtual {p0}, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->hasNext()Z
+
+    .line 8
+    move-result v0
+
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 11
+    const/4 v0, 0x1
+
+    .line 12
+    iput-boolean v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->isNextConsumed:Z
+
+    .line 14
+    iget-object v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/BlockingFlowableNext$NextIterator;->next:Ljava/lang/Object;
+
+    .line 16
+    return-object v0
+
+    .line 17
+    :cond_0
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    .line 19
+    const-string v1, "No more elements"
+
+    .line 21
+    invoke-direct {v0, v1}, Ljava/util/NoSuchElementException;-><init>(Ljava/lang/String;)V
+
+    .line 24
+    throw v0
+
+    .line 25
+    :cond_1
+    invoke-static {v0}, Lio/reactivex/rxjava3/internal/util/ExceptionHelper;->wrapOrThrow(Ljava/lang/Throwable;)Ljava/lang/RuntimeException;
+
+    .line 28
+    move-result-object v0
+
+    .line 29
+    throw v0
+
+    nop
+.end method
+
+.method public remove()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/UnsupportedOperationException;
+
+    .line 3
+    const-string v1, "Read only iterator"
+
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 8
+    throw v0
+.end method

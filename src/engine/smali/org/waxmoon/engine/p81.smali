@@ -1,0 +1,8 @@
+.class public interface abstract Lorg/waxmoon/engine/p81;
+.super Ljava/lang/Object;
+.source "r8-map-id-cb4f29db2aedfd2b2289df293f350c67b3dd067b8f47a4884fc933d38310d12d"
+
+
+# virtual methods
+.method public abstract g0(Ljava/lang/Object;IZ)V
+.end method

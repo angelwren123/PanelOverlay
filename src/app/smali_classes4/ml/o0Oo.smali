@@ -1,0 +1,43 @@
+.class public Lml/o0Oo;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# static fields
+.field public static o:Ljq/o0;
+    .annotation runtime Ljq/Oo0;
+        name = ""
+        value = {
+            I,
+            Landroid/content/Intent;
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const-class v0, Lml/o0Oo;
+
+    .line 3
+    const-string v1, "android.credentials.ui.ProviderPendingIntentResponse"
+
+    .line 5
+    invoke-static {v0, v1}, Ljq/o;->o0(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Class;
+
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+.end method

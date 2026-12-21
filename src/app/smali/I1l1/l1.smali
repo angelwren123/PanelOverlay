@@ -1,0 +1,37 @@
+.class public interface abstract LI1l1/l1;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+# interfaces
+.implements Llll1/p0;
+
+
+# static fields
+.field public static final oo:Llll1/oOoO;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 4
+
+    .line 1
+    new-instance v0, Llll1/oOoO;
+
+    .line 3
+    const-string v1, "camerax.core.thread.backgroundExecutor"
+
+    .line 5
+    const-class v2, Ljava/util/concurrent/Executor;
+
+    .line 7
+    const/4 v3, 0x0
+
+    .line 8
+    invoke-direct {v0, v1, v2, v3}, Llll1/oOoO;-><init>(Ljava/lang/String;Ljava/lang/Class;Landroid/hardware/camera2/CaptureRequest$Key;)V
+
+    .line 11
+    sput-object v0, LI1l1/l1;->oo:Llll1/oOoO;
+
+    .line 13
+    return-void
+.end method

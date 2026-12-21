@@ -1,0 +1,7 @@
+Copyright (c) 2023-2050 Hiplay
+Author: waxmoon
+Project: https://github.com/WaxMoon/Hiplay
+Country: China
+Email: cocos_sh@sina.com
+AppId: HIPLAY
+key: cab9c5bc2389e2

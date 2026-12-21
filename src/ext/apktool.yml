@@ -1,0 +1,13 @@
+version: 3.0.3
+apkFileName: ext.jar
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 24
+  targetSdkVersion: 24
+resourcesInfo:
+  packageId: 127
+  packageName: org.waxmoon.ext 
+doNotCompress:
+- arsc

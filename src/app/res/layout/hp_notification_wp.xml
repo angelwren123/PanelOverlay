@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/hp_notification_view" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:id="@id/hp_notification_holder_1" android:padding="1.0px" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/hp_notification_holder_2" android:padding="1.0px" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/hp_notification_holder_1">
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/hp_notification_holder_3" android:padding="1.0px" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/hp_notification_holder_2">
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/hp_notification_holder_4" android:padding="1.0px" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/hp_notification_holder_3">
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

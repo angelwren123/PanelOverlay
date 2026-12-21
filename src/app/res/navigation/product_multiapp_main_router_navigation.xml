@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/router_navigation" app:startDestination="@id/router_apps"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="Apps" android:name="org.waxmoon.play.product.ma.ui.page.router.apps.AppsFragment" android:id="@id/router_apps">
+        <argument android:name="space" android:defaultValue="-1" app:argType="integer" />
+        <argument android:name="title" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <deepLink app:uri="moon://main.router.ma/apps?space={space}&amp;title={title}" />
+    </fragment>
+    <fragment android:label="AboutUs" android:name="org.waxmoon.play.product.ma.ui.page.router.about.AboutUsFragment" android:id="@id/router_about_us">
+        <deepLink app:uri="moon://main.router.ma/about" />
+    </fragment>
+    <fragment android:label="Settings" android:name="org.waxmoon.play.product.ma.ui.page.router.setting.SettingsFragment" android:id="@id/router_main_settings">
+        <deepLink app:uri="moon://main.router.ma/main/settings" />
+    </fragment>
+    <fragment android:label="BuyVip" android:name="org.waxmoon.play.product.ma.ui.page.router.buyVip.BuyVipFragment" android:id="@id/router_buy_vip">
+        <deepLink app:uri="moon://main.router.ma/buy/vip" />
+    </fragment>
+    <fragment android:label="FreeVip" android:name="org.waxmoon.play.product.ma.ui.page.router.freeVip.FreeVipFragment" android:id="@id/router_free_vip">
+        <deepLink app:uri="moon://main.router.ma/ads/vip" />
+    </fragment>
+    <fragment android:label="CodeRecharge" android:name="org.waxmoon.play.product.ma.ui.page.router.codeRedeem.CodeRedeemFragment" android:id="@id/router_code_recharge">
+        <argument android:name="targetWebUrl" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <deepLink app:uri="moon://main.router.ma/account/code_redeem?targetWebUrl={targetWebUrl}" />
+    </fragment>
+    <fragment android:label="VipRebind" android:name="org.waxmoon.play.product.ma.ui.page.router.vipRebind.VipRebindFragment" android:id="@id/router_vip_rebind">
+        <deepLink app:uri="moon://main.router.ma/account/vip_rebind" />
+    </fragment>
+    <fragment android:label="Detail" android:name="org.waxmoon.play.product.ma.ui.page.router.appDetail.VirtualAppDetailFragment" android:id="@id/router_virtual_app_detail">
+        <argument android:name="space" android:defaultValue="-1" app:argType="integer" />
+        <argument android:name="pkg" android:defaultValue="" app:argType="string" />
+        <deepLink app:uri="moon://main.router.ma/detail/{space}/{pkg}" />
+    </fragment>
+    <fragment android:label="Hardware" android:name="org.waxmoon.play.product.ma.ui.page.router.virtualDeviceInfo.VirtualDeviceInfoFragment" android:id="@id/router_hardware_info">
+        <argument android:name="space" android:defaultValue="-1" app:argType="integer" />
+        <argument android:name="pkg" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <deepLink app:uri="moon://main.router.ma/vinfo?space={space}&amp;pkg={pkg}" />
+    </fragment>
+    <fragment android:label="Hardware" android:name="org.waxmoon.play.product.ma.ui.page.router.spaceFolder.VirtualSpaceFolderFragment" android:id="@id/router_space_folder">
+        <argument android:name="space" android:defaultValue="-1" app:argType="integer" />
+        <deepLink app:uri="moon://main.router.ma/folder?space={space}" />
+    </fragment>
+    <fragment android:label="Launch" android:name="org.waxmoon.play.product.ma.ui.page.router.launcher.VirtualLauncherFragment" android:id="@id/router_virtual_app_launch">
+        <argument android:name="space" android:defaultValue="-1" app:argType="integer" />
+        <argument android:name="pkg" android:defaultValue="" app:argType="string" />
+        <argument android:name="delay" android:defaultValue="0L" app:argType="long" />
+        <deepLink app:uri="moon://main.router.ma/launch/{space}/{pkg}?delay={delay}" />
+    </fragment>
+    <fragment android:label="Memory" android:name="org.waxmoon.play.product.ma.ui.page.router.memory.MemoryInfoFragment" android:id="@id/router_memory_info">
+        <argument android:name="space" android:defaultValue="-1" app:argType="integer" />
+        <deepLink app:uri="moon://main.router.ma/minfo?space={space}" />
+    </fragment>
+    <fragment android:label="Storage" android:name="org.waxmoon.play.product.ma.ui.page.router.storage.StorageInfoFragment" android:id="@id/router_storage_info">
+        <argument android:name="space" android:defaultValue="-1" app:argType="integer" />
+        <argument android:name="pkg" android:defaultValue="" app:argType="string" app:nullable="false" />
+        <deepLink app:uri="moon://main.router.ma/sinfo?space={space}pkg={pkg}" />
+    </fragment>
+    <fragment android:label="LanguageSwitch" android:name="org.waxmoon.play.product.ma.ui.page.router.language.LanguageSwitchFragment" android:id="@id/router_language_switch">
+        <deepLink app:uri="moon://main.router.ma/language" />
+    </fragment>
+</navigation>

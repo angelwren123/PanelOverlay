@@ -1,0 +1,53 @@
+.class public final Lcom/google/android/gms/internal/ads/zzfxp;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# annotations
+.annotation build Lcom/google/android/gms/common/internal/ShowFirstParty;
+.end annotation
+
+
+# direct methods
+.method public static zza(Landroid/content/Context;ILcom/google/android/gms/internal/ads/zzbds;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/android/gms/internal/ads/zzfxg;)Lcom/google/android/gms/internal/ads/zzfyu;
+    .locals 8
+
+    .line 1
+    new-instance v0, Lcom/google/android/gms/internal/ads/zzfxo;
+
+    .line 3
+    const/4 v2, 0x1
+
+    .line 4
+    const-string v6, "1"
+
+    .line 6
+    move-object v1, p0
+
+    .line 7
+    move-object v3, p2
+
+    .line 8
+    move-object v4, p3
+
+    .line 9
+    move-object v5, p4
+
+    .line 10
+    move-object v7, p6
+
+    .line 11
+    invoke-direct/range {v0 .. v7}, Lcom/google/android/gms/internal/ads/zzfxo;-><init>(Landroid/content/Context;ILcom/google/android/gms/internal/ads/zzbds;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/android/gms/internal/ads/zzfxg;)V
+
+    .line 14
+    const p0, 0xc350
+
+    .line 17
+    invoke-virtual {v0, p0}, Lcom/google/android/gms/internal/ads/zzfxo;->zza(I)Lcom/google/android/gms/internal/ads/zzfyu;
+
+    .line 20
+    move-result-object p0
+
+    .line 21
+    return-object p0
+.end method

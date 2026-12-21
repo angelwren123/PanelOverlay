@@ -1,0 +1,69 @@
+.class public final Lio/reactivex/rxjava3/internal/operators/flowable/FlowableFromPublisher;
+.super Lio/reactivex/rxjava3/core/Flowable;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lio/reactivex/rxjava3/core/Flowable<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final publisher:Lpl/o0;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lpl/o0;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lpl/o0;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lpl/o0;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Lio/reactivex/rxjava3/core/Flowable;-><init>()V
+
+    .line 4
+    iput-object p1, p0, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableFromPublisher;->publisher:Lpl/o0;
+
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public subscribeActual(Lpl/oo;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lpl/oo;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lio/reactivex/rxjava3/internal/operators/flowable/FlowableFromPublisher;->publisher:Lpl/o0;
+
+    .line 3
+    invoke-interface {v0, p1}, Lpl/o0;->subscribe(Lpl/oo;)V
+
+    .line 6
+    return-void
+.end method

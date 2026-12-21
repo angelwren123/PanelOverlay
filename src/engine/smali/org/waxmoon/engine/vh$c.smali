@@ -1,0 +1,93 @@
+.class public final Lorg/waxmoon/engine/vh$c;
+.super Ljava/lang/Object;
+.source "r8-map-id-cb4f29db2aedfd2b2289df293f350c67b3dd067b8f47a4884fc933d38310d12d"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lorg/waxmoon/engine/vh;->k(Lorg/waxmoon/engine/e00;)Ljava/util/Comparator;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lorg/waxmoon/engine/e00;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lorg/waxmoon/engine/e00;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lorg/waxmoon/engine/e00;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lorg/waxmoon/engine/e00;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lorg/waxmoon/engine/vh$c;->a:Lorg/waxmoon/engine/e00;
+
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Ljava/lang/Object;",
+            ")I"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lorg/waxmoon/engine/vh$c;->a:Lorg/waxmoon/engine/e00;
+
+    .line 3
+    invoke-interface {v0, p2}, Lorg/waxmoon/engine/e00;->v(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 6
+    move-result-object p2
+
+    .line 7
+    check-cast p2, Ljava/lang/Comparable;
+
+    .line 9
+    invoke-interface {v0, p1}, Lorg/waxmoon/engine/e00;->v(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 12
+    move-result-object p1
+
+    .line 13
+    check-cast p1, Ljava/lang/Comparable;
+
+    .line 15
+    invoke-static {p2, p1}, Lorg/waxmoon/engine/vh;->l(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+
+    .line 18
+    move-result p1
+
+    .line 19
+    return p1
+.end method

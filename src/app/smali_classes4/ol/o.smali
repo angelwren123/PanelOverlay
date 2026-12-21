@@ -1,0 +1,69 @@
+.class public Lol/o;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# static fields
+.field private static o:Ljq/o0O;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljq/o0O;"
+        }
+    .end annotation
+
+    .annotation runtime Ljq/oo;
+        name = "detailMessage"
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const-class v0, Lol/o;
+
+    .line 3
+    const-class v1, Ljava/lang/Throwable;
+
+    .line 5
+    invoke-static {v0, v1}, Ljq/o;->oo(Ljava/lang/Class;Ljava/lang/Class;)V
+
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+.end method
+
+.method public static o(Ljava/lang/String;Ljava/lang/Throwable;)V
+    .locals 1
+
+    .line 1
+    sget-object v0, Lol/o;->o:Ljq/o0O;
+
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 5
+    :try_start_0
+    iget-object v0, v0, Ljq/o0O;->o:Ljava/lang/reflect/Field;
+
+    .line 7
+    invoke-virtual {v0, p1, p0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 10
+    :catch_0
+    :cond_0
+    return-void
+.end method

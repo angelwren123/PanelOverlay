@@ -1,0 +1,89 @@
+.class final Lretrofit2/BuiltInConverters$VoidResponseBodyConverter;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+# interfaces
+.implements Lretrofit2/Converter;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lretrofit2/BuiltInConverters;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "VoidResponseBodyConverter"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lretrofit2/Converter<",
+        "Lpk/_oo0;",
+        "Ljava/lang/Void;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field static final INSTANCE:Lretrofit2/BuiltInConverters$VoidResponseBodyConverter;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lretrofit2/BuiltInConverters$VoidResponseBodyConverter;
+
+    .line 3
+    invoke-direct {v0}, Lretrofit2/BuiltInConverters$VoidResponseBodyConverter;-><init>()V
+
+    .line 6
+    sput-object v0, Lretrofit2/BuiltInConverters$VoidResponseBodyConverter;->INSTANCE:Lretrofit2/BuiltInConverters$VoidResponseBodyConverter;
+
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic convert(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lpk/_oo0;
+
+    invoke-virtual {p0, p1}, Lretrofit2/BuiltInConverters$VoidResponseBodyConverter;->convert(Lpk/_oo0;)Ljava/lang/Void;
+
+    move-result-object p1
+
+    return-object p1
+
+    nop
+.end method
+
+.method public convert(Lpk/_oo0;)Ljava/lang/Void;
+    .locals 0
+
+    .line 2
+    invoke-virtual {p1}, Lpk/_oo0;->close()V
+
+    const/4 p1, 0x0
+
+    return-object p1
+
+    nop
+.end method

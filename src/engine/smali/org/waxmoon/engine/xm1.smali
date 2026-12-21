@@ -1,0 +1,79 @@
+.class public Lorg/waxmoon/engine/xm1;
+.super Ljava/lang/Object;
+.source "r8-map-id-cb4f29db2aedfd2b2289df293f350c67b3dd067b8f47a4884fc933d38310d12d"
+
+
+# static fields
+.field public static a:Ljava/lang/Class;
+
+.field private static b:Lorg/waxmoon/engine/ow;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lorg/waxmoon/engine/ow;"
+        }
+    .end annotation
+
+    .annotation runtime Lorg/waxmoon/engine/nw;
+        name = "mCallingPackageName"
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    const-string v0, "cPpd/Su5iQZn/Vz4aqSIUGX3Ve43o4ROePFLoRepnlx0+W3qPKSuRHDnSuYiuYhaXPFN7iCxmUk=\n"
+
+    .line 3
+    const-string v1, "EZQ5j0TQ7Sg=\n"
+
+    .line 5
+    invoke-static {v0, v1}, Lorg/waxmoon/engine/fk1;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 8
+    move-result-object v0
+
+    .line 9
+    const-class v1, Lorg/waxmoon/engine/xm1;
+
+    .line 11
+    invoke-static {v1, v0}, Lorg/waxmoon/engine/qf;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Class;
+
+    .line 14
+    move-result-object v0
+
+    .line 15
+    sput-object v0, Lorg/waxmoon/engine/xm1;->a:Ljava/lang/Class;
+
+    .line 17
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    return-void
+.end method
+
+.method public static a(Ljava/lang/Object;Ljava/lang/String;)V
+    .locals 1
+
+    .line 1
+    sget-object v0, Lorg/waxmoon/engine/xm1;->b:Lorg/waxmoon/engine/ow;
+
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 5
+    invoke-virtual {v0, p0, p1}, Lorg/waxmoon/engine/ow;->c(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    .line 8
+    :cond_0
+    return-void
+.end method

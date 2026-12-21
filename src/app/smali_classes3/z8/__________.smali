@@ -1,0 +1,263 @@
+.class public final Lz8/__________;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+# interfaces
+.implements Lz8/II1;
+
+
+# instance fields
+.field public final O:Landroid/view/View;
+
+.field public final o:Landroid/view/ViewGroup;
+
+.field public final o0:Landroid/view/View;
+
+.field public final synthetic oO:Lz8/l_;
+
+.field public oo:Z
+
+
+# direct methods
+.method public constructor <init>(Lz8/l_;Landroid/view/ViewGroup;Landroid/view/View;Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lz8/__________;->oO:Lz8/l_;
+
+    .line 3
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+
+    .line 6
+    const/4 p1, 0x1
+
+    .line 7
+    iput-boolean p1, p0, Lz8/__________;->oo:Z
+
+    .line 9
+    iput-object p2, p0, Lz8/__________;->o:Landroid/view/ViewGroup;
+
+    .line 11
+    iput-object p3, p0, Lz8/__________;->O:Landroid/view/View;
+
+    .line 13
+    iput-object p4, p0, Lz8/__________;->o0:Landroid/view/View;
+
+    .line 15
+    return-void
+.end method
+
+
+# virtual methods
+.method public final O()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final OO()V
+    .locals 3
+
+    .line 1
+    const v0, 0x7f0a0235
+
+    .line 4
+    const/4 v1, 0x0
+
+    .line 5
+    iget-object v2, p0, Lz8/__________;->o0:Landroid/view/View;
+
+    .line 7
+    invoke-virtual {v2, v0, v1}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
+
+    .line 10
+    iget-object v0, p0, Lz8/__________;->o:Landroid/view/ViewGroup;
+
+    .line 12
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getOverlay()Landroid/view/ViewGroupOverlay;
+
+    .line 15
+    move-result-object v0
+
+    .line 16
+    iget-object v1, p0, Lz8/__________;->O:Landroid/view/View;
+
+    .line 18
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroupOverlay;->remove(Landroid/view/View;)V
+
+    .line 21
+    const/4 v0, 0x0
+
+    .line 22
+    iput-boolean v0, p0, Lz8/__________;->oo:Z
+
+    .line 24
+    return-void
+.end method
+
+.method public final Oo(Lz8/Il1;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final o0()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final oO(Lz8/Il1;)V
+    .locals 0
+
+    .line 1
+    iget-boolean p1, p0, Lz8/__________;->oo:Z
+
+    .line 3
+    if-eqz p1, :cond_0
+
+    .line 5
+    invoke-virtual {p0}, Lz8/__________;->OO()V
+
+    .line 8
+    :cond_0
+    return-void
+.end method
+
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lz8/__________;->OO()V
+
+    return-void
+.end method
+
+.method public final onAnimationEnd(Landroid/animation/Animator;Z)V
+    .locals 0
+
+    if-nez p2, :cond_0
+
+    .line 2
+    invoke-virtual {p0}, Lz8/__________;->OO()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final onAnimationPause(Landroid/animation/Animator;)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lz8/__________;->o:Landroid/view/ViewGroup;
+
+    .line 3
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->getOverlay()Landroid/view/ViewGroupOverlay;
+
+    .line 6
+    move-result-object p1
+
+    .line 7
+    iget-object v0, p0, Lz8/__________;->O:Landroid/view/View;
+
+    .line 9
+    invoke-virtual {p1, v0}, Landroid/view/ViewGroupOverlay;->remove(Landroid/view/View;)V
+
+    .line 12
+    return-void
+.end method
+
+.method public final onAnimationResume(Landroid/animation/Animator;)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lz8/__________;->O:Landroid/view/View;
+
+    .line 3
+    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 6
+    move-result-object v0
+
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 9
+    iget-object v0, p0, Lz8/__________;->o:Landroid/view/ViewGroup;
+
+    .line 11
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getOverlay()Landroid/view/ViewGroupOverlay;
+
+    .line 14
+    move-result-object v0
+
+    .line 15
+    invoke-virtual {v0, p1}, Landroid/view/ViewGroupOverlay;->add(Landroid/view/View;)V
+
+    .line 18
+    return-void
+
+    .line 19
+    :cond_0
+    iget-object p1, p0, Lz8/__________;->oO:Lz8/l_;
+
+    .line 21
+    invoke-virtual {p1}, Lz8/Il1;->cancel()V
+
+    .line 24
+    return-void
+.end method
+
+.method public final onAnimationStart(Landroid/animation/Animator;Z)V
+    .locals 1
+
+    .line 1
+    if-eqz p2, :cond_0
+
+    .line 3
+    iget-object p1, p0, Lz8/__________;->o0:Landroid/view/View;
+
+    .line 5
+    const p2, 0x7f0a0235
+
+    .line 8
+    iget-object v0, p0, Lz8/__________;->O:Landroid/view/View;
+
+    .line 10
+    invoke-virtual {p1, p2, v0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
+
+    .line 13
+    iget-object p1, p0, Lz8/__________;->o:Landroid/view/ViewGroup;
+
+    .line 15
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->getOverlay()Landroid/view/ViewGroupOverlay;
+
+    .line 18
+    move-result-object p1
+
+    .line 19
+    invoke-virtual {p1, v0}, Landroid/view/ViewGroupOverlay;->add(Landroid/view/View;)V
+
+    .line 22
+    const/4 p1, 0x1
+
+    .line 23
+    iput-boolean p1, p0, Lz8/__________;->oo:Z
+
+    .line 25
+    :cond_0
+    return-void
+.end method
+
+.method public final oo(Lz8/Il1;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1, p0}, Lz8/Il1;->oOoOo(Lz8/II1;)Lz8/Il1;
+
+    .line 4
+    return-void
+.end method

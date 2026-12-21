@@ -1,0 +1,292 @@
+.class public final Lpk/IlIlI;
+.super Lpk/_l0o;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lpk/IlIlI$o;,
+        Lpk/IlIlI$o0;
+    }
+.end annotation
+
+
+# static fields
+.field public static final o0:Lpk/IlIlI$o0;
+
+.field private static final oo:Lpk/________;
+
+
+# instance fields
+.field private final O:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private final o:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, Lpk/IlIlI$o0;
+
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, Lpk/IlIlI$o0;-><init>(Lkotlin/jvm/internal/ll1;)V
+
+    .line 7
+    sput-object v0, Lpk/IlIlI;->o0:Lpk/IlIlI$o0;
+
+    .line 9
+    sget-object v0, Lpk/________;->oO:Lpk/________$o;
+
+    .line 11
+    const-string v1, "application/x-www-form-urlencoded"
+
+    .line 13
+    invoke-virtual {v0, v1}, Lpk/________$o;->o(Ljava/lang/String;)Lpk/________;
+
+    .line 16
+    move-result-object v0
+
+    .line 17
+    sput-object v0, Lpk/IlIlI;->oo:Lpk/________;
+
+    .line 19
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/util/List;Ljava/util/List;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    const-string v0, "encodedNames"
+
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l1I1;->OoOo(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    const-string v0, "encodedValues"
+
+    .line 8
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l1I1;->OoOo(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    invoke-direct {p0}, Lpk/_l0o;-><init>()V
+
+    .line 14
+    invoke-static {p1}, Lqk/oo;->Il1(Ljava/util/List;)Ljava/util/List;
+
+    .line 17
+    move-result-object p1
+
+    .line 18
+    iput-object p1, p0, Lpk/IlIlI;->o:Ljava/util/List;
+
+    .line 20
+    invoke-static {p2}, Lqk/oo;->Il1(Ljava/util/List;)Ljava/util/List;
+
+    .line 23
+    move-result-object p1
+
+    .line 24
+    iput-object p1, p0, Lpk/IlIlI;->O:Ljava/util/List;
+
+    .line 26
+    return-void
+.end method
+
+
+# virtual methods
+.method public final contentLength()J
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    const/4 v1, 0x1
+
+    .line 3
+    invoke-virtual {p0, v0, v1}, Lpk/IlIlI;->o(Lel/oo00;Z)J
+
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    return-wide v0
+.end method
+
+.method public contentType()Lpk/________;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lpk/IlIlI;->oo:Lpk/________;
+
+    .line 3
+    return-object v0
+.end method
+
+.method public final o(Lel/oo00;Z)J
+    .locals 3
+
+    .line 1
+    if-eqz p2, :cond_0
+
+    .line 3
+    new-instance p1, Lel/o0o0;
+
+    .line 5
+    invoke-direct {p1}, Lel/o0o0;-><init>()V
+
+    .line 8
+    goto :goto_0
+
+    .line 9
+    :cond_0
+    invoke-static {p1}, Lkotlin/jvm/internal/l1I1;->O00(Ljava/lang/Object;)V
+
+    .line 12
+    invoke-interface {p1}, Lel/oo00;->O0O0()Lel/o0o0;
+
+    .line 15
+    move-result-object p1
+
+    .line 16
+    :goto_0
+    iget-object v0, p0, Lpk/IlIlI;->o:Ljava/util/List;
+
+    .line 18
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 21
+    move-result v0
+
+    .line 22
+    const/4 v1, 0x0
+
+    .line 23
+    :goto_1
+    if-ge v1, v0, :cond_2
+
+    .line 25
+    if-lez v1, :cond_1
+
+    .line 27
+    const/16 v2, 0x26
+
+    .line 29
+    invoke-virtual {p1, v2}, Lel/o0o0;->ll(I)Lel/o0o0;
+
+    .line 32
+    :cond_1
+    iget-object v2, p0, Lpk/IlIlI;->o:Ljava/util/List;
+
+    .line 34
+    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 37
+    move-result-object v2
+
+    .line 38
+    check-cast v2, Ljava/lang/String;
+
+    .line 40
+    invoke-virtual {p1, v2}, Lel/o0o0;->_0(Ljava/lang/String;)Lel/o0o0;
+
+    .line 43
+    const/16 v2, 0x3d
+
+    .line 45
+    invoke-virtual {p1, v2}, Lel/o0o0;->ll(I)Lel/o0o0;
+
+    .line 48
+    iget-object v2, p0, Lpk/IlIlI;->O:Ljava/util/List;
+
+    .line 50
+    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 53
+    move-result-object v2
+
+    .line 54
+    check-cast v2, Ljava/lang/String;
+
+    .line 56
+    invoke-virtual {p1, v2}, Lel/o0o0;->_0(Ljava/lang/String;)Lel/o0o0;
+
+    .line 59
+    add-int/lit8 v1, v1, 0x1
+
+    .line 61
+    goto :goto_1
+
+    .line 62
+    :cond_2
+    if-eqz p2, :cond_3
+
+    .line 64
+    iget-wide v0, p1, Lel/o0o0;->_______:J
+
+    .line 66
+    invoke-virtual {p1}, Lel/o0o0;->O()V
+
+    .line 69
+    return-wide v0
+
+    .line 70
+    :cond_3
+    const-wide/16 p1, 0x0
+
+    .line 72
+    return-wide p1
+.end method
+
+.method public writeTo(Lel/oo00;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "sink"
+
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l1I1;->OoOo(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    const/4 v0, 0x0
+
+    .line 7
+    invoke-virtual {p0, p1, v0}, Lpk/IlIlI;->o(Lel/oo00;Z)J
+
+    .line 10
+    return-void
+.end method

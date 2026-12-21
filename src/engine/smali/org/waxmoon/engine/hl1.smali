@@ -1,0 +1,650 @@
+.class public Lorg/waxmoon/engine/hl1;
+.super Lorg/waxmoon/engine/gl1;
+.source "r8-map-id-cb4f29db2aedfd2b2289df293f350c67b3dd067b8f47a4884fc933d38310d12d"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lorg/waxmoon/engine/gl1;-><init>()V
+
+    .line 4
+    return-void
+.end method
+
+.method private static final Y5(Ljava/lang/CharSequence;I)C
+    .locals 1
+
+    .line 1
+    const-string v0, "<this>"
+
+    .line 3
+    invoke-static {p0, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    invoke-interface {p0, p1}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 9
+    move-result p0
+
+    .line 10
+    return p0
+.end method
+
+.method public static final synthetic Z5(Ljava/lang/CharSequence;)Ljava/lang/Character;
+    .locals 1
+
+    .line 1
+    const-string v0, "<this>"
+
+    .line 3
+    invoke-static {p0, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    invoke-static {p0}, Lorg/waxmoon/engine/il1;->R7(Ljava/lang/CharSequence;)Ljava/lang/Character;
+
+    .line 9
+    move-result-object p0
+
+    .line 10
+    return-object p0
+.end method
+
+.method public static final synthetic a6(Ljava/lang/CharSequence;Lorg/waxmoon/engine/e00;)Ljava/lang/Character;
+    .locals 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<R::",
+            "Ljava/lang/Comparable<",
+            "-TR;>;>(",
+            "Ljava/lang/CharSequence;",
+            "Lorg/waxmoon/engine/e00;",
+            ")",
+            "Ljava/lang/Character;"
+        }
+    .end annotation
+
+    .line 1
+    const-string v0, "<this>"
+
+    .line 3
+    invoke-static {p0, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    const-string v0, "selector"
+
+    .line 8
+    invoke-static {p1, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    .line 14
+    move-result v0
+
+    .line 15
+    if-nez v0, :cond_0
+
+    .line 17
+    const/4 p0, 0x0
+
+    .line 18
+    return-object p0
+
+    .line 19
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 20
+    invoke-interface {p0, v0}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 23
+    move-result v0
+
+    .line 24
+    invoke-static {p0}, Lorg/waxmoon/engine/gl1;->j3(Ljava/lang/CharSequence;)I
+
+    .line 27
+    move-result v1
+
+    .line 28
+    if-nez v1, :cond_1
+
+    .line 30
+    invoke-static {v0}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    .line 33
+    move-result-object p0
+
+    .line 34
+    return-object p0
+
+    .line 35
+    :cond_1
+    invoke-static {v0}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    .line 38
+    move-result-object v2
+
+    .line 39
+    invoke-interface {p1, v2}, Lorg/waxmoon/engine/e00;->v(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 42
+    move-result-object v2
+
+    .line 43
+    check-cast v2, Ljava/lang/Comparable;
+
+    .line 45
+    const/4 v3, 0x1
+
+    .line 46
+    if-gt v3, v1, :cond_3
+
+    .line 48
+    :goto_0
+    invoke-interface {p0, v3}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 51
+    move-result v4
+
+    .line 52
+    invoke-static {v4}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    .line 55
+    move-result-object v5
+
+    .line 56
+    invoke-interface {p1, v5}, Lorg/waxmoon/engine/e00;->v(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 59
+    move-result-object v5
+
+    .line 60
+    check-cast v5, Ljava/lang/Comparable;
+
+    .line 62
+    invoke-interface {v2, v5}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
+
+    .line 65
+    move-result v6
+
+    .line 66
+    if-gez v6, :cond_2
+
+    .line 68
+    move v0, v4
+
+    .line 69
+    move-object v2, v5
+
+    .line 70
+    :cond_2
+    if-eq v3, v1, :cond_3
+
+    .line 72
+    add-int/lit8 v3, v3, 0x1
+
+    .line 74
+    goto :goto_0
+
+    .line 75
+    :cond_3
+    invoke-static {v0}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    .line 78
+    move-result-object p0
+
+    .line 79
+    return-object p0
+.end method
+
+.method public static final synthetic b6(Ljava/lang/CharSequence;Ljava/util/Comparator;)Ljava/lang/Character;
+    .locals 1
+
+    .line 1
+    const-string v0, "<this>"
+
+    .line 3
+    invoke-static {p0, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    const-string v0, "comparator"
+
+    .line 8
+    invoke-static {p1, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    invoke-static {p0, p1}, Lorg/waxmoon/engine/il1;->T7(Ljava/lang/CharSequence;Ljava/util/Comparator;)Ljava/lang/Character;
+
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
+.end method
+
+.method public static final synthetic c6(Ljava/lang/CharSequence;)Ljava/lang/Character;
+    .locals 1
+
+    .line 1
+    const-string v0, "<this>"
+
+    .line 3
+    invoke-static {p0, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    invoke-static {p0}, Lorg/waxmoon/engine/il1;->f8(Ljava/lang/CharSequence;)Ljava/lang/Character;
+
+    .line 9
+    move-result-object p0
+
+    .line 10
+    return-object p0
+.end method
+
+.method public static final synthetic d6(Ljava/lang/CharSequence;Lorg/waxmoon/engine/e00;)Ljava/lang/Character;
+    .locals 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<R::",
+            "Ljava/lang/Comparable<",
+            "-TR;>;>(",
+            "Ljava/lang/CharSequence;",
+            "Lorg/waxmoon/engine/e00;",
+            ")",
+            "Ljava/lang/Character;"
+        }
+    .end annotation
+
+    .line 1
+    const-string v0, "<this>"
+
+    .line 3
+    invoke-static {p0, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    const-string v0, "selector"
+
+    .line 8
+    invoke-static {p1, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    .line 14
+    move-result v0
+
+    .line 15
+    if-nez v0, :cond_0
+
+    .line 17
+    const/4 p0, 0x0
+
+    .line 18
+    return-object p0
+
+    .line 19
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 20
+    invoke-interface {p0, v0}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 23
+    move-result v0
+
+    .line 24
+    invoke-static {p0}, Lorg/waxmoon/engine/gl1;->j3(Ljava/lang/CharSequence;)I
+
+    .line 27
+    move-result v1
+
+    .line 28
+    if-nez v1, :cond_1
+
+    .line 30
+    invoke-static {v0}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    .line 33
+    move-result-object p0
+
+    .line 34
+    return-object p0
+
+    .line 35
+    :cond_1
+    invoke-static {v0}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    .line 38
+    move-result-object v2
+
+    .line 39
+    invoke-interface {p1, v2}, Lorg/waxmoon/engine/e00;->v(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 42
+    move-result-object v2
+
+    .line 43
+    check-cast v2, Ljava/lang/Comparable;
+
+    .line 45
+    const/4 v3, 0x1
+
+    .line 46
+    if-gt v3, v1, :cond_3
+
+    .line 48
+    :goto_0
+    invoke-interface {p0, v3}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 51
+    move-result v4
+
+    .line 52
+    invoke-static {v4}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    .line 55
+    move-result-object v5
+
+    .line 56
+    invoke-interface {p1, v5}, Lorg/waxmoon/engine/e00;->v(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 59
+    move-result-object v5
+
+    .line 60
+    check-cast v5, Ljava/lang/Comparable;
+
+    .line 62
+    invoke-interface {v2, v5}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
+
+    .line 65
+    move-result v6
+
+    .line 66
+    if-lez v6, :cond_2
+
+    .line 68
+    move v0, v4
+
+    .line 69
+    move-object v2, v5
+
+    .line 70
+    :cond_2
+    if-eq v3, v1, :cond_3
+
+    .line 72
+    add-int/lit8 v3, v3, 0x1
+
+    .line 74
+    goto :goto_0
+
+    .line 75
+    :cond_3
+    invoke-static {v0}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    .line 78
+    move-result-object p0
+
+    .line 79
+    return-object p0
+.end method
+
+.method public static final synthetic e6(Ljava/lang/CharSequence;Ljava/util/Comparator;)Ljava/lang/Character;
+    .locals 1
+
+    .line 1
+    const-string v0, "<this>"
+
+    .line 3
+    invoke-static {p0, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    const-string v0, "comparator"
+
+    .line 8
+    invoke-static {p1, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    invoke-static {p0, p1}, Lorg/waxmoon/engine/il1;->h8(Ljava/lang/CharSequence;Ljava/util/Comparator;)Ljava/lang/Character;
+
+    .line 14
+    move-result-object p0
+
+    .line 15
+    return-object p0
+.end method
+
+.method private static final f6(Ljava/lang/CharSequence;Lorg/waxmoon/engine/e00;)Ljava/math/BigDecimal;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/CharSequence;",
+            "Lorg/waxmoon/engine/e00;",
+            ")",
+            "Ljava/math/BigDecimal;"
+        }
+    .end annotation
+
+    .line 1
+    const-string v0, "<this>"
+
+    .line 3
+    invoke-static {p0, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    const-string v0, "selector"
+
+    .line 8
+    invoke-static {p1, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    const-wide/16 v0, 0x0
+
+    .line 13
+    invoke-static {v0, v1}, Ljava/math/BigDecimal;->valueOf(J)Ljava/math/BigDecimal;
+
+    .line 16
+    move-result-object v0
+
+    .line 17
+    const-string v1, "valueOf(...)"
+
+    .line 19
+    invoke-static {v0, v1}, Lorg/waxmoon/engine/bf0;->o(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 22
+    const/4 v1, 0x0
+
+    .line 23
+    :goto_0
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    .line 26
+    move-result v2
+
+    .line 27
+    if-ge v1, v2, :cond_0
+
+    .line 29
+    invoke-interface {p0, v1}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 32
+    move-result v2
+
+    .line 33
+    invoke-static {v2}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    .line 36
+    move-result-object v2
+
+    .line 37
+    invoke-interface {p1, v2}, Lorg/waxmoon/engine/e00;->v(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 40
+    move-result-object v2
+
+    .line 41
+    check-cast v2, Ljava/math/BigDecimal;
+
+    .line 43
+    invoke-virtual {v0, v2}, Ljava/math/BigDecimal;->add(Ljava/math/BigDecimal;)Ljava/math/BigDecimal;
+
+    .line 46
+    move-result-object v0
+
+    .line 47
+    const-string v2, "add(...)"
+
+    .line 49
+    invoke-static {v0, v2}, Lorg/waxmoon/engine/bf0;->o(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 52
+    add-int/lit8 v1, v1, 0x1
+
+    .line 54
+    goto :goto_0
+
+    .line 55
+    :cond_0
+    return-object v0
+.end method
+
+.method private static final g6(Ljava/lang/CharSequence;Lorg/waxmoon/engine/e00;)Ljava/math/BigInteger;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/CharSequence;",
+            "Lorg/waxmoon/engine/e00;",
+            ")",
+            "Ljava/math/BigInteger;"
+        }
+    .end annotation
+
+    .line 1
+    const-string v0, "<this>"
+
+    .line 3
+    invoke-static {p0, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    const-string v0, "selector"
+
+    .line 8
+    invoke-static {p1, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    const-wide/16 v0, 0x0
+
+    .line 13
+    invoke-static {v0, v1}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
+
+    .line 16
+    move-result-object v0
+
+    .line 17
+    const-string v1, "valueOf(...)"
+
+    .line 19
+    invoke-static {v0, v1}, Lorg/waxmoon/engine/bf0;->o(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 22
+    const/4 v1, 0x0
+
+    .line 23
+    :goto_0
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    .line 26
+    move-result v2
+
+    .line 27
+    if-ge v1, v2, :cond_0
+
+    .line 29
+    invoke-interface {p0, v1}, Ljava/lang/CharSequence;->charAt(I)C
+
+    .line 32
+    move-result v2
+
+    .line 33
+    invoke-static {v2}, Ljava/lang/Character;->valueOf(C)Ljava/lang/Character;
+
+    .line 36
+    move-result-object v2
+
+    .line 37
+    invoke-interface {p1, v2}, Lorg/waxmoon/engine/e00;->v(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 40
+    move-result-object v2
+
+    .line 41
+    check-cast v2, Ljava/math/BigInteger;
+
+    .line 43
+    invoke-virtual {v0, v2}, Ljava/math/BigInteger;->add(Ljava/math/BigInteger;)Ljava/math/BigInteger;
+
+    .line 46
+    move-result-object v0
+
+    .line 47
+    const-string v2, "add(...)"
+
+    .line 49
+    invoke-static {v0, v2}, Lorg/waxmoon/engine/bf0;->o(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 52
+    add-int/lit8 v1, v1, 0x1
+
+    .line 54
+    goto :goto_0
+
+    .line 55
+    :cond_0
+    return-object v0
+.end method
+
+.method public static final h6(Ljava/lang/CharSequence;)Ljava/util/SortedSet;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/CharSequence;",
+            ")",
+            "Ljava/util/SortedSet<",
+            "Ljava/lang/Character;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    const-string v0, "<this>"
+
+    .line 3
+    invoke-static {p0, v0}, Lorg/waxmoon/engine/bf0;->p(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    new-instance v0, Ljava/util/TreeSet;
+
+    .line 8
+    invoke-direct {v0}, Ljava/util/TreeSet;-><init>()V
+
+    .line 11
+    invoke-static {p0, v0}, Lorg/waxmoon/engine/il1;->g9(Ljava/lang/CharSequence;Ljava/util/Collection;)Ljava/util/Collection;
+
+    .line 14
+    move-result-object p0
+
+    .line 15
+    check-cast p0, Ljava/util/SortedSet;
+
+    .line 17
+    return-object p0
+.end method

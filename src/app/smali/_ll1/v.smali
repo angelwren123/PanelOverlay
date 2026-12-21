@@ -1,0 +1,127 @@
+.class public final L_ll1/v;
+.super Ljava/lang/Object;
+.source "r8-map-id-5600c7f307e70be8a15a79491a73ec5999d91767ae6be50a8e88d29d3a355e40"
+
+
+# instance fields
+.field private final O:Lt1/o0O;
+
+.field private final o:Lt1/o0O;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    new-instance v0, Lt1/o0O;
+
+    .line 6
+    const/4 v1, 0x1
+
+    .line 7
+    invoke-direct {v0, v1}, Lt1/o0O;-><init>(Z)V
+
+    .line 10
+    iput-object v0, p0, L_ll1/v;->o:Lt1/o0O;
+
+    .line 12
+    new-instance v0, Lt1/o0O;
+
+    .line 14
+    invoke-direct {v0, v1}, Lt1/o0O;-><init>(Z)V
+
+    .line 17
+    iput-object v0, p0, L_ll1/v;->O:Lt1/o0O;
+
+    .line 19
+    return-void
+.end method
+
+
+# virtual methods
+.method public final O()J
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, L_ll1/v;->o:Lt1/o0O;
+
+    .line 3
+    const v1, 0x7f7fffff    # Float.MAX_VALUE
+
+    .line 6
+    invoke-virtual {v0, v1}, Lt1/o0O;->O(F)F
+
+    .line 9
+    move-result v0
+
+    .line 10
+    iget-object v2, p0, L_ll1/v;->O:Lt1/o0O;
+
+    .line 12
+    invoke-virtual {v2, v1}, Lt1/o0O;->O(F)F
+
+    .line 15
+    move-result v1
+
+    .line 16
+    invoke-static {v0, v1}, LIl/o0O;->o(FF)J
+
+    .line 19
+    move-result-wide v0
+
+    .line 20
+    return-wide v0
+.end method
+
+.method public final o(JJ)V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, L_ll1/v;->o:Lt1/o0O;
+
+    .line 3
+    const/16 v1, 0x20
+
+    .line 5
+    shr-long v1, p3, v1
+
+    .line 7
+    long-to-int v1, v1
+
+    .line 8
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 11
+    move-result v1
+
+    .line 12
+    invoke-virtual {v0, v1, p1, p2}, Lt1/o0O;->o(FJ)V
+
+    .line 15
+    iget-object v0, p0, L_ll1/v;->O:Lt1/o0O;
+
+    .line 17
+    const-wide v1, 0xffffffffL
+
+    .line 22
+    and-long/2addr p3, v1
+
+    .line 23
+    long-to-int p3, p3
+
+    .line 24
+    invoke-static {p3}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 27
+    move-result p3
+
+    .line 28
+    invoke-virtual {v0, p3, p1, p2}, Lt1/o0O;->o(FJ)V
+
+    .line 31
+    return-void
+.end method
